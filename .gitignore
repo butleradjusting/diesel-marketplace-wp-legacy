@@ -1,4 +1,9 @@
-# WordPress Core (reinstallable)
+# ===========================
+# Diesel Marketplace Git Repo
+# Track ONLY custom code
+# ===========================
+
+# WordPress Core
 /wp-admin/
 /wp-includes/
 /wp-*.php
@@ -6,36 +11,55 @@
 /license.txt
 /readme.html
 /xmlrpc.php
-
-# Config (contains secrets)
 wp-config.php
 wp-salt.php
 
-# Uploads (media files - too large for git)
+# Uploads (media)
 wp-content/uploads/
 
-# Cache
+# Cache & generated
 wp-content/cache/
 wp-content/breeze-config/
 wp-content/advanced-cache.php
 wp-content/object-cache.php
 wp-content/db.php
+wp-content/wflogs/
 
-# Debug logs
+# === Commercial Plugins (managed via WP Admin) ===
+wp-content/plugins/akismet/
+wp-content/plugins/breeze/
+wp-content/plugins/contact-form-7/
+wp-content/plugins/elementor/
+wp-content/plugins/elementskit-lite/
+wp-content/plugins/essential-addons-for-elementor-lite/
+wp-content/plugins/hello.php
+wp-content/plugins/motors-car-dealership-classified-listings/
+wp-content/plugins/motors-car-dealership-classified-listings-pro/
+wp-content/plugins/object-cache-pro/
+wp-content/plugins/seo-by-rank-math/
+wp-content/plugins/tuxedo-big-file-uploads/
+wp-content/plugins/woocommerce/
+wp-content/plugins/wordfence/
+wp-content/plugins/wp-mail-smtp/
+
+# === Commercial/Default Themes ===
+wp-content/themes/hello-elementor/
+wp-content/themes/twentytwentyfive/
+wp-content/themes/twentytwentyfour/
+wp-content/themes/twentytwentythree/
+
+# Logs & debug
 *.log
 dm_debug*.txt
 dm_homepage_log.txt
 dm_terms_log.txt
 
-# OS files
+# OS & editor
 .DS_Store
 Thumbs.db
-
-# Node/Composer
-node_modules/
-vendor/
-
-# Backup files
 *.bak
 *.swp
 *~
+node_modules/
+vendor/
+wp-content/plugins/insert-headers-and-footers/
