@@ -1,0 +1,1248 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ============================================================
+   DIESEL MARKETPLACE — DEALER LANDING PAGE (ELEMENTOR EMBEDDED)
+   Optimized for WordPress/Motors theme embedding
+   ============================================================ */
+
+:root {
+  /* Brand Colors */
+  --red: #c41230;
+  --red-dark: #9e0e27;
+  --red-glow: rgba(196, 18, 48, 0.3);
+  --red-light: #e8344f;
+
+  /* Neutrals */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #111111;
+  --bg-card: #151515;
+  --bg-card-hover: #1a1a1a;
+  --bg-elevated: #1e1e1e;
+  --border: #222222;
+  --border-light: #2a2a2a;
+
+  /* Text */
+  --text-primary: #ffffff;
+  --text-secondary: #b0b0b0;
+  --text-muted: #707070;
+  --text-dim: #505050;
+
+  /* Effects */
+  --shadow-card: 0 4px 24px rgba(0,0,0,0.4);
+  --shadow-hover: 0 12px 40px rgba(0,0,0,0.6);
+  --shadow-red: 0 4px 20px rgba(196, 18, 48, 0.25);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 0.2s var(--ease-out);
+  --transition-med: 0.4s var(--ease-out);
+  --transition-slow: 0.6s var(--ease-out);
+}
+
+/* ========== UTILITY: SCROLL REVEAL ========== */
+.dm-dealers .reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
+}
+.dm-dealers .reveal.visible {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+.dm-dealers .reveal-delay-1 { transition-delay: 0.1s; }
+.dm-dealers .reveal-delay-2 { transition-delay: 0.2s; }
+.dm-dealers .reveal-delay-3 { transition-delay: 0.3s; }
+.dm-dealers .reveal-delay-4 { transition-delay: 0.4s; }
+
+/* ========== HERO SECTION ========== */
+.dm-dealers .hero {
+  position: relative;
+  padding: 80px 40px 100px;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+.dm-dealers .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(196, 18, 48, 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 50% at 80% 20%, rgba(30, 30, 60, 0.3) 0%, transparent 60%),
+    linear-gradient(180deg, var(--bg-primary) 0%, #0d0d12 50%, var(--bg-primary) 100%);
+  z-index: 0;
+}
+.dm-dealers .hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 60px 60px;
+  z-index: 0;
+}
+.dm-dealers .hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+}
+.dm-dealers .hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(196, 18, 48, 0.08);
+  color: var(--red);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(196, 18, 48, 0.2);
+  margin-bottom: 24px;
+}
+.dm-dealers .hero h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 68px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+.dm-dealers .hero h1 .highlight {
+  color: var(--red) !important;
+  position: relative !important;
+  display: inline !important;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+.dm-dealers .hero h1 .highlight::after {
+  content: '' !important;
+  position: absolute !important;
+  bottom: 4px !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 4px !important;
+  background: var(--red) !important;
+  opacity: 0.3 !important;
+  border-radius: 2px !important;
+  z-index: -1 !important;
+}
+.dm-dealers .hero p {
+  font-size: 18px;
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+  line-height: 1.6;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ========== BUTTONS ========== */
+.dm-dealers .btn-red {
+  display: inline-block;
+  background: var(--red) !important;
+  color: #fff !important;
+  padding: 14px 32px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-red);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dm-dealers .btn-red:hover {
+  background: var(--red-light) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(196, 18, 48, 0.35);
+}
+.dm-dealers .btn-white {
+  display: inline-block;
+  background: #fff !important;
+  color: #0a0a0a !important;
+  padding: 14px 32px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dm-dealers .btn-white:hover {
+  background: var(--text-secondary) !important;
+  transform: translateY(-2px);
+}
+.dm-dealers .btn-outline {
+  display: inline-block;
+  background: transparent !important;
+  color: #fff !important;
+  padding: 14px 32px;
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-md);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.dm-dealers .btn-outline:hover {
+  border-color: var(--red);
+  color: var(--red) !important;
+}
+
+/* ========== CTA SECTION ========== */
+.dm-dealers .cta-section {
+  padding: 60px 40px;
+  background: linear-gradient(135deg, rgba(196, 18, 48, 0.15) 0%, rgba(196, 18, 48, 0.05) 100%);
+  border: 1px solid rgba(196, 18, 48, 0.15);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.dm-dealers .cta-section h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: var(--text-primary) !important;
+}
+.dm-dealers .cta-section p {
+  font-size: 18px;
+  color: var(--text-secondary) !important;
+  margin-bottom: 32px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ========== FEATURES GRID ========== */
+.dm-dealers .features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin: 60px 0;
+}
+.dm-dealers .feature-card {
+  background: var(--bg-card);
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  transition: all var(--transition-med);
+}
+.dm-dealers .feature-card:hover {
+  border-color: var(--red);
+  box-shadow: 0 12px 40px rgba(196, 18, 48, 0.15);
+  transform: translateY(-4px);
+}
+.dm-dealers .feature-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+.dm-dealers .feature-card p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.dm-dealers .feature-card-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+  color: var(--red);
+}
+
+/* ========== SECTION TITLES ========== */
+.dm-dealers .section-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+  color: var(--text-primary) !important;
+  margin-bottom: 12px;
+}
+.dm-dealers .section-subtitle {
+  font-size: 16px;
+  color: var(--text-secondary) !important;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* ========== PRICING SECTION ========== */
+.dm-dealers .pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin: 60px 0;
+}
+.dm-dealers .pricing-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: all var(--transition-med);
+  text-align: center;
+  position: relative;
+}
+.dm-dealers .pricing-card.featured {
+  border-color: var(--red);
+  box-shadow: 0 0 40px rgba(196, 18, 48, 0.2);
+  transform: scale(1.05);
+}
+.dm-dealers .pricing-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+.dm-dealers .pricing-card .price {
+  font-family: 'Oswald', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--red);
+  margin: 20px 0;
+}
+.dm-dealers .pricing-card .price-period {
+  color: var(--text-secondary);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.dm-dealers .pricing-card ul {
+  list-style: none;
+  margin: 30px 0;
+  text-align: left;
+}
+.dm-dealers .pricing-card li {
+  padding: 10px 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dm-dealers .pricing-card li:last-child {
+  border-bottom: none;
+}
+.dm-dealers .check-icon {
+  color: var(--red) !important;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+/* ========== COMPARISON TABLE ========== */
+.dm-dealers .comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 40px 0;
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+}
+.dm-dealers .comparison-table th {
+  background: var(--bg-elevated);
+  padding: 16px;
+  text-align: left;
+  font-weight: 600;
+  color: var(--text-secondary) !important;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.dm-dealers .comparison-table th.highlight-col {
+  color: var(--red) !important;
+}
+.dm-dealers .comparison-table td {
+  padding: 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  color: var(--text-secondary) !important;
+  font-size: 14px;
+}
+.dm-dealers .comparison-table td.highlight-col {
+  background: rgba(196, 18, 48, 0.05) !important;
+  color: var(--red) !important;
+  font-weight: 600;
+}
+.dm-dealers .comparison-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* ========== HOW IT WORKS / STEPS ========== */
+.dm-dealers .steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+  margin: 60px 0;
+}
+.dm-dealers .step-card {
+  background: var(--bg-card);
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  text-align: center;
+  transition: all var(--transition-med);
+  position: relative;
+}
+.dm-dealers .step-card:hover {
+  border-color: var(--red);
+  transform: translateY(-4px);
+}
+.dm-dealers .step-number {
+  font-family: 'Oswald', sans-serif;
+  font-size: 56px;
+  font-weight: 700;
+  color: var(--red);
+  margin-bottom: 12px;
+  opacity: 0.8;
+}
+.dm-dealers .step-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+.dm-dealers .step-card p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ========== TESTIMONIALS ========== */
+.dm-dealers .testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin: 60px 0;
+}
+.dm-dealers .testimonial-card {
+  background: var(--bg-card);
+  padding: 32px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  transition: all var(--transition-med);
+}
+.dm-dealers .testimonial-card:hover {
+  border-color: var(--red);
+  box-shadow: 0 12px 40px rgba(196, 18, 48, 0.15);
+  transform: translateY(-4px);
+}
+.dm-dealers .testimonial-quote {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+.dm-dealers .testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dm-dealers .testimonial-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--red);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+}
+.dm-dealers .testimonial-info h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+.dm-dealers .testimonial-info p {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin: 2px 0 0 0;
+}
+
+/* ========== FAQ ========== */
+.dm-dealers .faq-container {
+  max-width: 800px;
+  margin: 60px auto;
+}
+.dm-dealers .faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+  overflow: hidden;
+  transition: all var(--transition-fast);
+}
+.dm-dealers .faq-item.open {
+  border-color: var(--red);
+  box-shadow: 0 4px 20px rgba(196, 18, 48, 0.1);
+}
+.dm-dealers .faq-question {
+  padding: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-card);
+  transition: all var(--transition-fast);
+  user-select: none;
+}
+.dm-dealers .faq-item.open .faq-question {
+  background: var(--bg-elevated);
+  color: var(--red);
+}
+.dm-dealers .faq-question:hover {
+  background: var(--bg-elevated);
+}
+.dm-dealers .faq-question h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.dm-dealers .faq-item.open .faq-question h3 {
+  color: var(--red);
+}
+.dm-dealers .faq-toggle {
+  font-size: 20px;
+  color: var(--text-secondary);
+  transition: transform var(--transition-fast);
+  flex-shrink: 0;
+}
+.dm-dealers .faq-item.open .faq-toggle {
+  transform: rotate(180deg);
+  color: var(--red);
+}
+.dm-dealers .faq-answer {
+  display: none;
+  padding: 0 20px 20px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+  background: var(--bg-card);
+}
+.dm-dealers .faq-item.open .faq-answer {
+  display: block;
+  animation: slideDown var(--transition-med);
+}
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========== GENERAL SECTION PADDING ========== */
+.dm-dealers section {
+  padding: 80px 40px;
+}
+
+/* ========== STICKY MOBILE CTA ========== */
+.dm-dealers .mobile-cta-bar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(10, 10, 10, 0.95);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid var(--border);
+  padding: 12px 16px;
+  z-index: 999;
+  gap: 12px;
+}
+.dm-dealers .mobile-cta-bar button {
+  flex: 1;
+  padding: 12px 16px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all var(--transition-fast);
+}
+.dm-dealers .mobile-cta-bar .btn-primary {
+  background: var(--red);
+  color: #fff;
+}
+.dm-dealers .mobile-cta-bar .btn-primary:active {
+  background: var(--red-dark);
+}
+.dm-dealers .mobile-cta-bar .btn-secondary {
+  background: transparent;
+  color: #fff;
+  border: 1px solid var(--border-light);
+}
+.dm-dealers .mobile-cta-bar .btn-secondary:active {
+  background: var(--border);
+}
+
+/* ========== HEADER / NAV ========== */
+.dm-dealers .site-header {
+  background: rgba(10, 10, 10, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background var(--transition-fast);
+}
+.dm-dealers .site-header.scrolled {
+  background: rgba(10, 10, 10, 0.95);
+  border-bottom-color: var(--border);
+}
+.dm-dealers .site-header .logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+.dm-dealers .site-header .logo img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+.dm-dealers .site-header nav {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+.dm-dealers .site-header nav a {
+  color: var(--text-secondary) !important;
+  text-decoration: none !important;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color var(--transition-fast);
+  position: relative;
+  font-family: 'Inter', sans-serif;
+}
+.dm-dealers .site-header nav a:hover { color: #fff !important; }
+.dm-dealers .site-header nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--red);
+  transition: width var(--transition-fast);
+}
+.dm-dealers .site-header nav a:hover::after { width: 100%; }
+.dm-dealers .site-header nav a.active { color: #fff !important; }
+.dm-dealers .site-header nav a.active::after { width: 100%; }
+.dm-dealers .site-header .nav-cta {
+  background: var(--red) !important;
+  color: #fff !important;
+  padding: 10px 24px !important;
+  border-radius: var(--radius-sm) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px !important;
+  transition: all var(--transition-fast) !important;
+  box-shadow: var(--shadow-red);
+}
+.dm-dealers .site-header .nav-cta:hover {
+  background: var(--red-light) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(196, 18, 48, 0.35) !important;
+}
+.dm-dealers .site-header .nav-cta::after { display: none !important; }
+.dm-dealers .site-header .mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 201;
+  line-height: 1;
+}
+
+/* ========== MOBILE MENU ========== */
+.dm-dealers .mobile-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 199;
+  opacity: 0; visibility: hidden; transition: opacity 0.3s, visibility 0.3s;
+}
+.dm-dealers .mobile-overlay.open { opacity: 1; visibility: visible; }
+.dm-dealers .mobile-drawer {
+  position: fixed; top: 0; right: -300px; width: 280px; height: 100%;
+  background: #111; z-index: 200; transition: right 0.3s ease;
+  padding: 80px 24px 40px; display: flex; flex-direction: column;
+  overflow-y: auto; border-left: 1px solid rgba(255,255,255,0.08);
+}
+.dm-dealers .mobile-drawer.open { right: 0; }
+.dm-dealers .mobile-drawer a {
+  color: #fff !important; text-decoration: none !important; font-family: 'Oswald', sans-serif;
+  font-size: 18px; font-weight: 500; padding: 16px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06); display: block;
+}
+.dm-dealers .mobile-drawer a:hover { color: var(--red) !important; }
+.dm-dealers .mobile-drawer .mobile-cta {
+  background: var(--red); color: #fff !important; text-align: center;
+  padding: 16px 24px; border-radius: 8px; font-weight: 700;
+  margin-top: 24px; border-bottom: none; font-size: 16px;
+}
+.dm-dealers .mobile-close {
+  position: absolute; top: 20px; right: 20px; background: none;
+  border: none; color: #fff; font-size: 28px; cursor: pointer; padding: 8px; line-height: 1;
+}
+
+/* ========== THEME CONFLICT OVERRIDES ========== */
+.dm-dealers * { box-sizing: border-box; }
+.dm-dealers {
+  background: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+.dm-dealers h1, .dm-dealers h2, .dm-dealers h3, .dm-dealers h4, .dm-dealers h5, .dm-dealers h6 {
+  color: #fff !important;
+  font-family: 'Oswald', sans-serif !important;
+}
+.dm-dealers p { color: var(--text-secondary) !important; }
+.dm-dealers a {
+  text-decoration: none;
+  color: var(--red);
+  transition: color var(--transition-fast);
+}
+.dm-dealers a:hover { color: var(--red-light); }
+
+/* ========== TRUST BAR GRID ========== */
+.dm-dealers .trust-bar-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* ========== RESPONSIVE ========== */
+.dm-dealers .stats-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+.dm-dealers .testimonials-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@media (max-width: 1024px) {
+  .dm-dealers .section-title { font-size: 32px; }
+  .dm-dealers .hero h1 { font-size: 48px; }
+  .dm-dealers section { padding: 60px 32px; }
+}
+
+@media (max-width: 768px) {
+  .dm-dealers .site-header { padding: 0 16px; height: 64px; }
+  .dm-dealers .site-header nav { display: none !important; }
+  .dm-dealers .site-header .mobile-menu-btn { display: block !important; }
+  .dm-dealers .site-header .logo img { height: 40px; }
+  .dm-dealers .hero {
+    padding: 60px 24px 80px;
+    min-height: auto;
+  }
+  .dm-dealers .hero h1 { font-size: 36px; }
+  .dm-dealers .hero p { font-size: 15px; }
+  .dm-dealers .section-title { font-size: 28px; }
+  .dm-dealers .pricing-card.featured { transform: scale(1); }
+  .dm-dealers section { padding: 50px 24px; }
+  .dm-dealers .mobile-cta-bar { display: flex; }
+  .dm-dealers .features-grid,
+  .dm-dealers .pricing-grid,
+  .dm-dealers .steps-grid,
+  .dm-dealers .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  .dm-dealers .stats-grid,
+  .dm-dealers .trust-bar-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .dm-dealers .hero h1 { font-size: 28px; }
+  .dm-dealers .section-title { font-size: 24px; }
+  .dm-dealers .hero p { font-size: 14px; }
+  .dm-dealers section { padding: 40px 16px; }
+  .dm-dealers .btn-red,
+  .dm-dealers .btn-white,
+  .dm-dealers .btn-outline {
+    padding: 12px 24px;
+    font-size: 13px;
+  }
+}
+
+</style>
+
+<div class="dm-dealers">
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="dmHeader">
+    <a href="/" class="logo"><img src="https://wordpress-1605653-6307518.cloudwaysapps.com/wp-content/uploads/2026/03/Diesel-Marketplace-Logo-Transparent.png" alt="Diesel Marketplace"></a>
+    <nav>
+      <a href="/listings/">Browse Trucks</a>
+      <a href="/sell-your-truck/">Sell Your Truck</a>
+      <a href="/dealers/" class="active">For Dealers</a>
+      <a href="#">VIN Valuations</a>
+      <a href="/sell-your-truck/" class="nav-cta">List My Truck</a>
+    </nav>
+    <button class="mobile-menu-btn" onclick="document.querySelector('.mobile-drawer').classList.add('open');document.querySelector('.mobile-overlay').classList.add('open');document.body.style.overflow='hidden';">☰</button>
+  </header>
+
+  <div class="mobile-overlay" onclick="document.querySelector('.mobile-drawer').classList.remove('open');this.classList.remove('open');document.body.style.overflow='';"></div>
+  <div class="mobile-drawer">
+    <button class="mobile-close" onclick="document.querySelector('.mobile-drawer').classList.remove('open');document.querySelector('.mobile-overlay').classList.remove('open');document.body.style.overflow='';">✕</button>
+    <a href="/listings-page/">Browse Trucks</a>
+    <a href="/sell-your-truck/">Sell Your Truck</a>
+    <a href="/for-dealers/">For Dealers</a>
+    <a href="/sell-your-truck/" class="mobile-cta">List My Truck — $49</a>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-content reveal">
+      <div class="hero-eyebrow">
+        <span style="width:6px;height:6px;background:#22c55e;border-radius:50%;display:inline-block;"></span>
+        Dealer Partnership Program
+      </div>
+      <h1>Grow Your <span class="highlight">Dealership</span></h1>
+      <p>List your entire diesel inventory on the nation's only diesel-focused marketplace. Every listing gets website exposure AND reaches our 14M+ social media audience.</p>
+      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+        <a href="#pricing" class="btn-red" style="text-decoration:none;">View Dealer Packages</a>
+        <a href="#how-it-works" class="btn-outline" style="text-decoration:none;">See How It Works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <section style="padding:40px;background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div style="display:grid;gap:24px;max-width:1000px;margin:0 auto;text-align:center;" class="trust-bar-grid reveal">
+      <div>
+        <div style="font-family:'Oswald',sans-serif;font-size:15px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:1px;">&#9989; Verified Listings</div>
+      </div>
+      <div>
+        <div style="font-family:'Oswald',sans-serif;font-size:15px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:1px;">&#128246; 14M+ Monthly Views</div>
+      </div>
+      <div>
+        <div style="font-family:'Oswald',sans-serif;font-size:15px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:1px;">&#128176; No Commissions</div>
+      </div>
+      <div>
+        <div style="font-family:'Oswald',sans-serif;font-size:15px;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:1px;">&#128200; Real-Time Analytics</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY DEALERS CHOOSE US (VALUE PROPS) ===== -->
+  <section>
+    <h2 class="section-title" style="text-align:center;">Why Dealers Choose <span style="color:var(--red);">Diesel Marketplace</span></h2>
+    <p class="section-subtitle" style="text-align:center;">Everything you need to sell more trucks. Nothing you don't.</p>
+    <div class="features-grid">
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-card-icon">&#128246;</div>
+        <h3>14M+ Monthly Social Reach</h3>
+        <p>Every listing gets posted to our Instagram (8M+ views), TikTok (6.2M+ views), and Facebook. Your trucks in front of real diesel buyers, not window shoppers.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-card-icon">&#127760;</div>
+        <h3>Website + Social Media Combo</h3>
+        <p>Your trucks live on a searchable, filterable website AND get featured on social media. Two products for the price of one. No other marketplace does this.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-3">
+        <div class="feature-card-icon">&#128202;</div>
+        <h3>Dealer Dashboard &amp; Analytics</h3>
+        <p>Track views, inquiries, and engagement per truck in real time. See what's working, adjust pricing, and make data-driven decisions.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-4">
+        <div class="feature-card-icon">&#128275;</div>
+        <h3>VIN Auto-Decode</h3>
+        <p>Enter a VIN and we auto-fill year, make, model, engine, and specs. List trucks in seconds, not hours. Guaranteed accuracy.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-card-icon">&#128176;</div>
+        <h3>Zero Commission Fees</h3>
+        <p>You keep 100% of every sale. Our revenue comes from your subscription — that's it. No per-lead charges, no hidden fees, no closing costs.</p>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-card-icon">&#9889;</div>
+        <h3>Diesel-Only Focus</h3>
+        <p>We're not a general vehicle marketplace. Every buyer on our platform is specifically looking for diesel trucks. Qualified leads, faster sales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== THE NUMBERS DON'T LIE (STATS) ===== -->
+  <section style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div style="text-align:center;">
+      <h2 class="section-title">The Numbers <span style="color:var(--red);">Don't Lie</span></h2>
+      <p class="section-subtitle">Real social media analytics from our platforms. Not projections — actual reach.</p>
+    </div>
+    <div class="stats-grid reveal" style="display:grid;gap:32px;max-width:1000px;margin:40px auto 0;">
+      <div style="text-align:center;">
+        <div style="font-size:28px;margin-bottom:8px;">&#128241;</div>
+        <div style="font-family:'Oswald',sans-serif;font-size:48px;font-weight:700;color:var(--red);line-height:1;">14M+</div>
+        <div style="font-weight:600;font-size:14px;color:#fff;margin-top:8px;">Monthly Social Views</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Instagram + TikTok combined</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:28px;margin-bottom:8px;">&#128200;</div>
+        <div style="font-family:'Oswald',sans-serif;font-size:48px;font-weight:700;color:var(--red);line-height:1;">125%</div>
+        <div style="font-weight:600;font-size:14px;color:#fff;margin-top:8px;">TikTok Growth</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Year-over-year increase</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:28px;margin-bottom:8px;">&#128101;</div>
+        <div style="font-family:'Oswald',sans-serif;font-size:48px;font-weight:700;color:var(--red);line-height:1;">240K</div>
+        <div style="font-weight:600;font-size:14px;color:#fff;margin-top:8px;">Monthly Engagement</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">Likes, comments, shares</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-size:28px;margin-bottom:8px;">&#127919;</div>
+        <div style="font-family:'Oswald',sans-serif;font-size:48px;font-weight:700;color:var(--red);line-height:1;">56%</div>
+        <div style="font-weight:600;font-size:14px;color:#fff;margin-top:8px;">Non-Follower Reach</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-top:4px;">New buyers discovering you organically</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section id="how-it-works">
+    <h2 class="section-title" style="text-align:center;">Get Started in <span style="color:var(--red);">4 Steps</span></h2>
+    <p class="section-subtitle" style="text-align:center;">From sign-up to your first listing live on the marketplace — it takes less than 10 minutes.</p>
+    <div class="steps-grid">
+      <div class="step-card reveal reveal-delay-1">
+        <div class="step-number">01</div>
+        <h3>Choose Your Plan</h3>
+        <p>Pick the package that fits your inventory size. Upgrade or downgrade anytime.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-2">
+        <div class="step-number">02</div>
+        <h3>Set Up Your Profile</h3>
+        <p>Create your dealer profile with your logo, contact info, and dealership description.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-3">
+        <div class="step-number">03</div>
+        <h3>List Your Trucks</h3>
+        <p>Enter a VIN, upload photos, set your price. Our VIN decoder fills the rest automatically.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-4">
+        <div class="step-number">04</div>
+        <h3>Get Buyers</h3>
+        <p>Your trucks go live on the marketplace AND our social media. Buyers contact you directly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section id="pricing" style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <h2 class="section-title" style="text-align:center;">Simple, Transparent <span style="color:var(--red);">Pricing</span></h2>
+    <p class="section-subtitle" style="text-align:center;">No hidden fees. No commissions. Just a flat monthly rate. Cancel anytime.</p>
+    <div class="pricing-grid" style="max-width:860px;margin:0 auto;">
+      <div class="pricing-card reveal reveal-delay-1">
+        <div style="font-size:12px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px;">Starter Kit</div>
+        <h3 style="font-family:'Oswald',sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:0.5px;">Get Industry Attention</h3>
+        <div class="price"><span style="font-size:24px;vertical-align:super;">$</span>300<span class="price-period">/mo</span></div>
+        <p style="color:var(--text-muted);font-size:13px;">Ideal for smaller dealers with limited inventory</p>
+        <ul>
+          <li><span class="check-icon">&#10003;</span> 3x posts per week on Instagram &amp; Facebook</li>
+          <li><span class="check-icon">&#10003;</span> Story posts to boost engagement</li>
+          <li><span class="check-icon">&#10003;</span> Website listing for every truck</li>
+          <li><span class="check-icon">&#10003;</span> Dealer dashboard access</li>
+          <li><span class="check-icon">&#10003;</span> VIN auto-decode</li>
+          <li><span class="check-icon">&#10003;</span> Lead notifications via email</li>
+          <li><span class="check-icon">&#10003;</span> Dealer profile page</li>
+        </ul>
+        <a href="#" class="btn-outline" style="display:block;text-align:center;text-decoration:none;">Get Started</a>
+      </div>
+
+      <div class="pricing-card featured reveal reveal-delay-2">
+        <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:11px;font-weight:700;padding:6px 16px;border-radius:20px;text-transform:uppercase;letter-spacing:1px;">Best Value</div>
+        <div style="font-size:12px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px;">Premium Package</div>
+        <h3 style="font-family:'Oswald',sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:0.5px;">Maximum Exposure</h3>
+        <div class="price"><span style="font-size:24px;vertical-align:super;">$</span>500<span class="price-period">/mo</span></div>
+        <p style="color:var(--text-muted);font-size:13px;">Ideal for larger dealers with 20+ vehicles</p>
+        <ul>
+          <li><span class="check-icon">&#10003;</span> 1 daily post across all social media</li>
+          <li><span class="check-icon">&#10003;</span> Instagram + Facebook + TikTok coverage</li>
+          <li><span class="check-icon">&#10003;</span> Premium Story placement</li>
+          <li><span class="check-icon">&#10003;</span> Website listing for every truck</li>
+          <li><span class="check-icon">&#10003;</span> Full analytics dashboard</li>
+          <li><span class="check-icon">&#10003;</span> VIN auto-decode</li>
+          <li><span class="check-icon">&#10003;</span> First access to new platform features</li>
+          <li><span class="check-icon">&#10003;</span> Verified dealer badge</li>
+          <li><span class="check-icon">&#10003;</span> Dedicated account support</li>
+        </ul>
+        <a href="#" class="btn-red" style="display:block;text-align:center;text-decoration:none;">Get Started</a>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text-muted);font-size:14px;margin-top:24px;">Need a custom package? <a href="#" style="color:var(--red);font-weight:600;">Contact us</a> and we'll build a plan that fits your dealership.</p>
+  </section>
+
+  <!-- ===== COMPARISON TABLE ===== -->
+  <section class="reveal">
+    <h2 class="section-title" style="text-align:center;">How We <span style="color:var(--red);">Compare</span></h2>
+    <p class="section-subtitle" style="text-align:center;">See why dealers are switching to Diesel Marketplace.</p>
+    <div style="overflow-x:auto;">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th></th>
+            <th class="highlight-col">Diesel Marketplace</th>
+            <th>Commercial Truck Trader</th>
+            <th>TruckPaper</th>
+            <th>Facebook / Craigslist</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Diesel-Only Focus</td>
+            <td class="highlight-col"><span class="check-icon">&#10003;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+          </tr>
+          <tr>
+            <td>Social Media Exposure (14M+)</td>
+            <td class="highlight-col"><span class="check-icon">&#10003;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+          </tr>
+          <tr>
+            <td>Transparent Pricing</td>
+            <td class="highlight-col"><span class="check-icon">&#10003;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+            <td><span class="check-icon">&#10003;</span></td>
+          </tr>
+          <tr>
+            <td>Dealer Dashboard + Analytics</td>
+            <td class="highlight-col"><span class="check-icon">&#10003;</span></td>
+            <td><span class="check-icon" style="color:var(--text-muted);">&#10003;</span></td>
+            <td><span class="check-icon" style="color:var(--text-muted);">&#10003;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+          </tr>
+          <tr>
+            <td>VIN Auto-Decode</td>
+            <td class="highlight-col"><span class="check-icon">&#10003;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+            <td><span style="color:var(--text-muted);">&#10007;</span></td>
+          </tr>
+          <tr>
+            <td>No Commission Fees</td>
+            <td class="highlight-col"><span class="check-icon">&#10003;</span></td>
+            <td><span class="check-icon" style="color:var(--text-muted);">&#10003;</span></td>
+            <td><span class="check-icon" style="color:var(--text-muted);">&#10003;</span></td>
+            <td><span class="check-icon">&#10003;</span></td>
+          </tr>
+          <tr style="background:rgba(196,18,48,0.03);">
+            <td style="font-weight:600;">Starting Price</td>
+            <td class="highlight-col" style="font-weight:700;">From $300/mo</td>
+            <td>Custom ($$$$)</td>
+            <td>~$240/mo per listing</td>
+            <td>Free (no support)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <h2 class="section-title" style="text-align:center;">What Dealers Are <span style="color:var(--red);">Saying</span></h2>
+    <div class="testimonials-grid" style="max-width:1000px;margin:40px auto 0;">
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-quote">"We were spending over $500 a month on TruckPaper with barely any leads. Switched to Diesel Marketplace and sold three trucks in the first month. The social media reach is a total game-changer."</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">JT</div>
+          <div class="testimonial-info">
+            <h4>Jason T.</h4>
+            <p>Owner — JT Diesel Sales, Houston TX</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-quote">"The dashboard is exactly what I needed. I can see which trucks are getting views, which are getting inquiries, and adjust my pricing accordingly. It's like having analytics built right into my lot."</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">MD</div>
+          <div class="testimonial-info">
+            <h4>Marcus D.</h4>
+            <p>Sales Manager — Lone Star Diesel, Dallas TX</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section style="background:var(--bg-secondary);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <h2 class="section-title" style="text-align:center;">Frequently <span style="color:var(--red);">Asked</span></h2>
+    <div class="faq-container">
+      <div class="faq-item open">
+        <div class="faq-question">
+          <h3>What's included in the social media exposure?</h3>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          Every active listing gets featured on our Instagram (8M+ monthly views), TikTok (6.2M+ monthly views), and Facebook pages. We create professional posts with your truck photos and key specs. Premium plans get daily posting — your trucks go out first and more frequently.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>Can I cancel anytime?</h3>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          Yes. All dealer subscriptions are month-to-month with no long-term contracts. Cancel anytime from your dashboard. Your listings stay active until the end of your billing period.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>What if I need a custom package?</h3>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          Contact us for a custom enterprise package. We can accommodate any inventory size with custom pricing and dedicated account management.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>How fast will my listings go live?</h3>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          Website listings go live within minutes of submission (after a quick quality review). Social media posts are typically published within 24-48 hours. Premium plan members get priority posting.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>Do you take a commission on sales?</h3>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          Never. You keep 100% of every sale. Our revenue comes from your monthly subscription — that's it. No hidden fees, no per-lead charges, no closing costs.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <h3>What's a "featured listing"?</h3>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer">
+          Featured listings get premium placement at the top of search results on the marketplace and a dedicated, high-visibility social media post. They also get a "Featured" badge that catches buyer attention.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-section reveal">
+    <h2 style="font-family:'Oswald',sans-serif;font-size:42px;text-transform:uppercase;">Ready to Sell More Diesel Trucks?</h2>
+    <p>Join the only marketplace built for diesel. Your trucks on the website + in front of 14 million social media viewers every month.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="#pricing" class="btn-white" style="text-decoration:none;">View Dealer Packages</a>
+      <a href="#" class="btn-outline" style="border-color:rgba(255,255,255,0.3);color:#fff;text-decoration:none;">Contact Sales</a>
+    </div>
+  </section>
+
+  <!-- ===== STICKY MOBILE CTA ===== -->
+  <div class="mobile-cta-bar">
+    <a href="#pricing" class="btn-primary" style="flex:1;text-align:center;text-decoration:none;color:#fff;background:var(--red);padding:12px 16px;border-radius:6px;font-weight:600;font-size:13px;">View Packages</a>
+    <a href="#" class="btn-secondary" style="flex:1;text-align:center;text-decoration:none;color:#fff;background:transparent;border:1px solid var(--border-light);padding:12px 16px;border-radius:6px;font-weight:600;font-size:13px;">Contact Sales</a>
+  </div>
+</div>
+
+<script>
+(function() {
+  // Scroll reveal with retry and fallback
+  function initReveal() {
+    var container = document.querySelector('.dm-dealers');
+    if (!container) { setTimeout(initReveal, 200); return; }
+
+    var els = container.querySelectorAll('.reveal');
+    if (els.length === 0) { setTimeout(initReveal, 200); return; }
+
+    var obs = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+
+    els.forEach(function(el) { obs.observe(el); });
+
+    // Fallback: make all visible after 2 seconds if not already observed
+    setTimeout(function() {
+      els.forEach(function(el) {
+        if (!el.classList.contains('visible')) {
+          el.classList.add('visible');
+        }
+      });
+    }, 2000);
+  }
+
+  // Run after a short delay to ensure Elementor widget is ready
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function() { setTimeout(initReveal, 100); });
+  } else {
+    setTimeout(initReveal, 100);
+  }
+
+  // Header scroll effect
+  var dmHeader = document.getElementById('dmHeader');
+  if (dmHeader) {
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 50) {
+        dmHeader.classList.add('scrolled');
+      } else {
+        dmHeader.classList.remove('scrolled');
+      }
+    });
+  }
+
+  // FAQ accordion
+  document.addEventListener('click', function(e) {
+    var question = e.target.closest('.dm-dealers .faq-question');
+    if (question) {
+      var item = question.closest('.faq-item');
+      item.classList.toggle('open');
+    }
+  });
+})();
+</script>
