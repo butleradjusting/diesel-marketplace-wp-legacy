@@ -1,0 +1,70 @@
+html,
+body {
+    height: 100%;
+}
+
+html {
+    display: block !important;
+}
+
+body {
+    overflow: auto;
+}
+
+body .email-default,
+body > table {
+    width: 600px !important;
+}
+
+body > table {
+    display: none;
+    padding: 0 !important;
+}
+
+body > table[data-branding=on] {
+    display: table;
+}
+
+body .email-default {
+    background-color: #FFF;
+}
+
+body .email-default[data-branding=on] {
+    display: none;
+}
+
+body.default {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body.default .header-modern {
+    display: none;
+}
+
+body.modern .header-default {
+    display: none;
+}
+
+body a {
+    pointer-events: none;
+}
+
+body[data-mode=mobile] > .email-default,
+body[data-mode=mobile] > table {
+    max-width: 320px !important;
+    margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol {
+    margin: 12px 0;
+}

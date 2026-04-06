@@ -1,0 +1,93 @@
+body.rtl .car-action-unit.add-to-compare.disabled:after {
+    right: 10px;
+}
+
+@media (max-width: 1024px) {
+    body.rtl .single-car-actions ul.list-unstyled li {
+        margin-right: 0px;
+    }
+}
+
+@media (max-width: 1024px) and (min-width: 361px) and (max-width: 410px) {
+    body.rtl .single-car-actions ul.list-unstyled li {
+        margin-left: 5px;
+    }
+}
+
+@media (max-width: 1024px) and (max-width: 360px) {
+    body.rtl .single-car-actions ul.list-unstyled li {
+        margin-left: 2px;
+    }
+}
+
+@media (max-width: 1024px) {
+    body.rtl .single-car-actions ul.list-unstyled li:last-child {
+        margin-left: 0;
+    }
+
+    body.rtl .single-car-actions ul.list-unstyled li a {
+        padding: 0;
+    }
+
+    body.rtl .single-car-actions ul.list-unstyled li a span {
+        display: none;
+    }
+
+    body.rtl .single-car-actions ul.list-unstyled li a.car-action-unit {
+        padding: 0;
+    }
+
+    body.rtl .single-car-actions ul.list-unstyled li a.car-action-unit i {
+        margin: 0;
+    }
+
+    body.rtl .single-car-actions ul.list-unstyled li a.car-action-unit .stm-icon-add {
+        margin-right: 5px;
+    }
+
+    body.rtl .single-car-actions ul.list-unstyled li a.car-action-unit .stm-icon-added {
+        margin-right: 5px;
+    }
+}
+
+body.rtl .single-car-actions ul.list-unstyled li span i {
+    margin: 0 0 0 8px;
+}
+
+body.rtl .single-car-actions ul.list-unstyled li a .stm-icon-add, body.rtl .single-car-actions ul.list-unstyled li a .stm-icon-added {
+    margin-right: 5px;
+}
+
+body.rtl .single-car-actions ul.list-unstyled li a i {
+    margin: 0 0 0 8px;
+}
+
+body.rtl .single-car-actions-buttons ul.list-unstyled li > a > i {
+    margin-right: 0;
+    margin-left: 7px;
+}
+
+body.rtl .single-car-actions-buttons ul.list-unstyled li > div > i, body.rtl .single-car-actions-buttons ul.list-unstyled li > span > i, body.rtl .single-car-actions-buttons ul.list-unstyled li .stm-show-on-hover > i {
+    margin-right: 0;
+    margin-left: 7px;
+}
+
+@media (max-width: 767px) {
+    body.rtl .single-car-actions-delimiters ul.list-unstyled li {
+        text-align: right;
+    }
+
+    body.rtl .single-car-actions-delimiters ul.list-unstyled li:nth-child(4n-1) {
+        text-align: left;
+    }
+}
+
+body.rtl .single-car-actions-delimiters ul.list-unstyled li > a > i {
+    margin-right: 0;
+    margin-left: 0.5em;
+}
+
+body.rtl .single-car-actions-delimiters ul.list-unstyled li > div > i, body.rtl .single-car-actions-delimiters ul.list-unstyled li > span > i, body.rtl .single-car-actions-delimiters ul.list-unstyled li .stm-show-on-hover > i {
+    margin-right: 0;
+    margin-left: 0.5em;
+}

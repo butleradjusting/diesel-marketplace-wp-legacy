@@ -1,0 +1,45 @@
+body div#page, body #wrapper {
+    overflow: visible;
+}
+
+@media (min-width: 1023px) {
+    .search-results-actions {
+        padding-top: 12px;
+    }
+}
+
+body.pro-filter-open .select2-container--open .select2-dropdown {
+    z-index: 100010;
+}
+
+.search-results-actions-triggers-sorting {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-results-actions-triggers-sorting .stm-view-by {
+    order: 2;
+}
+
+.stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].form-control, .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].stm_listing_search_location, .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].form-control, .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].stm_listing_search_location {
+    border-radius: 8px;
+}
+
+.free-skin .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].form-control, .free-skin .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].stm_listing_search_location, .free-skin .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].form-control, .free-skin .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].stm_listing_search_location {
+    background-color: var(--motors-filter-field-bg-color);
+    color: var(--motors-filter-field-text-color);
+    border: 1px solid var(--motors-filter-border-color);
+}
+
+.free-skin .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].form-control::-moz-placeholder, .free-skin .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].stm_listing_search_location::-moz-placeholder, .free-skin .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].form-control::-moz-placeholder, .free-skin .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].stm_listing_search_location::-moz-placeholder {
+    color: var(--motors-filter-field-text-color-lowalpha) !important;
+}
+
+.free-skin .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].form-control::placeholder, .free-skin .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].stm_listing_search_location::placeholder, .free-skin .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].form-control::placeholder, .free-skin .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].stm_listing_search_location::placeholder {
+    color: var(--motors-filter-field-text-color-lowalpha) !important;
+}
+
+.free-skin .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].form-control:focus, .free-skin .stm-pro-layout--inventory-modern .stm-inventory-pro-filter input[type=text].stm_listing_search_location:focus, .free-skin .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].form-control:focus, .free-skin .stm-pro-layout--inventory-modern-modular .stm-inventory-pro-filter input[type=text].stm_listing_search_location:focus {
+    border-color: var(--motors-filter-field-link-color);
+}

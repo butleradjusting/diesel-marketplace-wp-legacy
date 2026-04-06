@@ -1,0 +1,440 @@
+.mvl-special-label {
+    background: var(--motors-spec-badge-color, #FAB637);
+}
+
+.mvl-sold-label {
+    background: var(--motors-sold-badge-color);
+}
+
+.mvl-label {
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    top: 16px;
+    left: 16px;
+    z-index: 10;
+}
+
+.mvl-label span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding: 2px 8px;
+}
+
+.mvl-label span i {
+    font-size: 14px;
+    margin-right: 4px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner {
+    background-color: var(--motors-card-bg-color, #ffffff);
+    border-radius: 8px;
+    padding: 0;
+    cursor: pointer;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    container-type: inline-size;
+    border: 0px solid transparent;
+    box-shadow: 0px 4px 8px 0px rgba(41, 36, 58, 0.04);
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out, background-color 0.1s ease-in-out;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner .mvl-listing-car-item-meta.has-actions {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover:hover {
+    outline: none;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner:hover {
+    outline: 2px solid var(--motors-card-btn-color-lowalpha, #3783E1);
+    box-shadow: 0px 4px 8px 0px rgba(41, 36, 58, 0.04);
+    background-color: var(--motors-card-bg-hover-color, #ffffff);
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner:hover .mvl-action-buttons.actions_hover {
+    margin: 0;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner .mvl-action-buttons.actions_hover {
+    margin: 0 -2px;
+    left: 0;
+    right: 0;
+    width: unset !important;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.special_car {
+    border-radius: 10px;
+    margin: -2px;
+    transition: bordder-bottom-color 1s ease-in-out;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.special_car:hover {
+    outline: none;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.special_car:hover.actions_hover {
+    border-bottom: none;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.special_car .mvl-action-buttons.actions_hover {
+    margin: 0 -2px;
+    left: 0;
+    right: 0;
+    width: unset !important;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover {
+    position: relative;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover .skin_3.mvl-card-listing-data .mvl-card-listing-data-inner {
+    border-bottom: 0;
+    margin-bottom: 0;
+    padding-bottom: 16px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover .mvl-action-buttons.actions_hover {
+    position: absolute;
+    top: 0;
+    z-index: -10;
+    background-color: var(--motors-card-bg-color, #ffffff);
+    transition: max-height 2s ease-out, transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+    max-height: 0px;
+    overflow: hidden;
+    opacity: 0;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover:hover:not(.special_car) {
+    border: 2px solid var(--motors-card-btn-color-lowalpha, #3783E1);
+    border-bottom: none;
+    border-bottom-color: var(--motors-accent-color, #3783E1);
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover:hover:not(.special_car) .mvl-action-buttons.actions_hover {
+    border-left: 2px solid var(--motors-card-btn-color-lowalpha, #3783E1);
+    border-right: 2px solid var(--motors-card-btn-color-lowalpha, #3783E1);
+    border-bottom: 2px solid var(--motors-card-btn-color-lowalpha, #3783E1);
+    margin: -2px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover:hover {
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    margin: -2px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover:hover .mvl-action-buttons {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    box-shadow: 0px 8px 8px 0px rgba(41, 36, 58, 0.04);
+    background-color: var(--motors-card-bg-hover-color, #ffffff);
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover:hover .mvl-action-buttons.actions_hover {
+    z-index: 21;
+    top: 100%;
+    opacity: 1;
+    transform: translateY(0);
+    width: 100%;
+    max-height: 100%;
+    padding: 16px 16px 8px 16px;
+    opacity: 1;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover.popup_actions_active {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner.actions_hover:not(:hover) .mvl-action-buttons.actions_hover {
+    transition: none;
+    opacity: 0;
+    transform: translateY(-10px);
+    z-index: -10;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-card-inner .image .image-inner {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    overflow: hidden;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .image-inner img {
+    height: 200px;
+    min-height: 200px;
+    transition: transform 0.3s ease-in-out;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .image-inner .interactive-hoverable {
+    min-height: 200px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .image-inner .interactive-hoverable .hoverable-wrap {
+    z-index: 1;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl-car-medias {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 20;
+    bottom: unset;
+    left: unset;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl-car-medias .stm-listing-media-unit {
+    margin: 0;
+    background: rgba(82, 82, 92, 0.5);
+    display: flex;
+    justify-content: center;
+    padding: 5px 6px 2px 6px;
+    border-radius: 4px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl-car-medias .stm-listing-media-unit span {
+    color: #ffffff;
+    margin-right: 5px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl-car-medias .stm-listing-media-unit i {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .stm-listing-favorite {
+    position: absolute;
+    right: 16px;
+    left: unset;
+    bottom: 16px;
+    top: unset;
+    opacity: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+    background: var(--motors-bg-alpha-contrast);
+    border-radius: 4px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .stm-listing-favorite.active {
+    background-color: var(--motors-card-btn-color, #1280DF);
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .stm-listing-favorite i {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl_compare_unit {
+    opacity: 1;
+    background: unset;
+    bottom: 16px;
+    left: unset;
+    right: 54px;
+    top: unset;
+    position: absolute;
+    z-index: 10;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl_compare_unit .mvl-skins-add-to-compare {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+    width: unset;
+    height: unset;
+    background: rgba(82, 82, 92, 0.5);
+    border-radius: 4px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl_compare_unit .mvl-skins-add-to-compare i {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl_compare_unit .mvl-skins-add-to-compare.stm-added {
+    background-color: var(--motors-card-btn-color, #1280DF);
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.image .mvl_compare_unit .mvl-skins-add-to-compare.active {
+    background-color: var(--motors-card-btn-color, #1280DF);
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl_listing_title_wrapper {
+    padding: 16px 16px 0 16px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl_listing_title_wrapper .mvl_listing_title_wrapper-inner {
+    display: flex;
+    align-items: center;
+    padding-bottom: 16px;
+    justify-content: space-between;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl_listing_title_wrapper .mvl_listing_title {
+    display: flex;
+    align-items: center;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl_listing_title_wrapper .mvl_listing_title {
+    word-wrap: break-word;
+    max-width: 185px;
+    margin-right: 5px;
+    color: var(--motors-card-title-color, #111827);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20.8px;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 3px;
+    transition: text-decoration-color 0.3s ease-in-out;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl-card-listing-data {
+    display: flex;
+    padding: 0px 16px 0 16px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl-card-listing-data .mvl-card-listing-data-inner {
+    display: flex;
+    list-style: none;
+    width: 100%;
+    padding: 0;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 0px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl-card-listing-data .mvl-card-listing-data-inner li {
+    display: flex;
+    align-items: center;
+    color: var(--motors-card-options-color, #4E5562);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl-card-listing-data .mvl-card-listing-data-inner li:not(:last-child)::after {
+    content: "";
+    display: block;
+    width: 3px;
+    height: 3px;
+    border-radius: 100%;
+    background-color: var(--motors-card-options-color, #4E5562);
+    margin: 0 8px;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl-card-listing-data .mvl-card-listing-data-inner li i {
+    display: none;
+}
+
+.stm-directory-grid-loop.skin_3 .skin_3.mvl-card-listing-data .mvl-card-listing-data-inner li span {
+    text-align: center;
+    word-wrap: break-word;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card {
+    padding: 0px 16px 0px 16px;
+    display: flex;
+    flex: 1;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card.has-actions {
+    padding: 0px 16px 0px 16px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-price-grid-card-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--motors-card-border-color, #ECEEF0);
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-price-wrapp {
+    display: flex;
+    justify-content: space-between;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-price-wrapp .mvl-price {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-price-wrapp .mvl-price .mvl-normal-price.has-sale-price {
+    color: var(--motors-card-price-color, #111827);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 18px;
+    margin-bottom: 3px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-price-wrapp .mvl-price .mvl-sale-price,
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-price-wrapp .mvl-price .mvl-normal-price {
+    color: var(--motors-card-title-color, #111827);
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-price-wrapp .mvl_listing_logo {
+    margin-right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-price-wrapp .mvl_listing_logo img {
+    -o-object-fit: contain;
+    object-fit: contain;
+    width: 36px;
+    height: 36px;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-view-listing {
+    width: 100%;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-view-listing a.mvl_view_listing_link {
+    display: flex;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid var(--motors-card-btn-color, #1280DF);
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: var(--motors-card-btn-color, #1280DF) !important;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-view-listing a.mvl_view_listing_link:hover {
+    opacity: 0.7;
+}
+
+.stm-directory-grid-loop.skin_3 .mvl-price-grid-card .mvl-view-listing a.mvl_view_listing_link i {
+    color: var(--motors-accent-color);
+    font-size: 16px;
+}

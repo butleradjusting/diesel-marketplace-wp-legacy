@@ -1,0 +1,32 @@
+{
+    "name": "motors_vehicles_listing/pro",
+    "description": "Motors – Car Dealer, Classifieds & Listing Pro",
+    "homepage": "https://motors.stylemixthemes.com/",
+    "license": "GPL-2.0-or-later",
+    "type": "wordpress-plugin",
+    "require": {
+        "php": "^7.4 || 8.0 - 8.3",
+        "ext-json": "*",
+        "ext-zip": "*",
+        "psr/cache": "^1.0",
+        "guzzlehttp/guzzle": "~6.5 || 7.7.0",
+        "google/apiclient": "~2.11.0",
+        "league/oauth2-facebook": "~2.0",
+        "car-api-team/carapi-php-sdk": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "MotorsVehiclesListing\\Pro\\": "includes/classes",
+            "MotorsVehiclesListing\\Pro\\Libs\\": "includes/libraries",
+            "MotorsVehiclesListing\\Pro\\Addons\\": "addons",
+            "Motors_Elementor_Widgets\\": "elementor/inc"
+        }
+    },
+    "config": {
+        "platform-check": false,
+        "optimize-autoloader": true,
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}

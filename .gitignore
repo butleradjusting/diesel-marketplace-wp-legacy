@@ -1,0 +1,41 @@
+# WordPress Core (reinstallable)
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/license.txt
+/readme.html
+/xmlrpc.php
+
+# Config (contains secrets)
+wp-config.php
+wp-salt.php
+
+# Uploads (media files - too large for git)
+wp-content/uploads/
+
+# Cache
+wp-content/cache/
+wp-content/breeze-config/
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+wp-content/db.php
+
+# Debug logs
+*.log
+dm_debug*.txt
+dm_homepage_log.txt
+dm_terms_log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node/Composer
+node_modules/
+vendor/
+
+# Backup files
+*.bak
+*.swp
+*~

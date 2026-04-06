@@ -1,0 +1,70 @@
+.buy-car-online .buy-car-online-btn {
+    display: flex;
+    padding: 14px 18px;
+    background-color: #1280DF;
+    color: #fff;
+    width: 100%;
+    justify-content: start;
+    align-items: center;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    outline: none;
+}
+
+.buy-car-online .buy-car-online-btn.out_stock {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.buy-car-online .buy-car-online-btn i {
+    font-size: 18px;
+    margin-right: 15px;
+}
+
+.buy-car-online .buy-car-online-btn svg {
+    width: 21px;
+    height: unset;
+}
+
+.buy-car-online .buy-car-online-btn:hover {
+    background-color: rgba(24, 137, 236, 0.842);
+    color: #fff;
+}
+
+.buy-car-online .buy-car-online-btn.right {
+    flex-direction: row-reverse;
+    justify-content: end;
+}
+
+.buy-car-online .buy-car-online-btn.right i {
+    margin-left: 15px;
+    margin-right: 0;
+}
+
+.buy-car-online .buy-car-online-btn.text-center {
+    justify-content: center;
+}
+
+.buy-car-online .buy-car-online-btn.text-right {
+    justify-content: end;
+}
+
+.buy-car-online .buy-car-online-stock {
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.buy-car-online .buy-car-online-stock.center {
+    text-align: center;
+}
+
+.buy-car-online .buy-car-online-stock.right {
+    text-align: right;
+}
+
+.buy-car-online .buy-car-online-stock.out_stock {
+    color: red;
+}

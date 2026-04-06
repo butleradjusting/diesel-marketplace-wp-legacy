@@ -1,0 +1,728 @@
+#stm_motors_vin_decoder {
+    display: -webkit-inline-box;
+    position: relative;
+    margin-bottom: 30px
+}
+
+#stm_motors_vin_decoder span {
+    display: none;
+    width: 20px !important;
+    height: 20px !important;
+    line-height: 20px;
+    color: #fff;
+    text-align: center;
+    background-color: #1bc744;
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    right: 35px;
+    font-size: 14px
+}
+
+#stm_motors_vin_decoder .loading {
+    background-color: #1a1a1a;
+    opacity: 1 !important;
+    z-index: 1000;
+    width: 25px;
+    height: 25px;
+    margin-left: 10px;
+    margin-top: 7px;
+    display: none
+}
+
+#checkVin {
+    padding: 0 35px;
+    height: 38px
+}
+
+#stm_motor_vin_desc {
+    color: #888;
+    font-size: 13px;
+    padding-left: 8px
+}
+
+.auto-complete-wrapper #error_message {
+    display: none;
+    color: #ff0c0c;
+    margin-top: 5px;
+    font-size: 12.5px;
+    margin-bottom: 30px
+}
+
+#stm_sell_a_car_form {
+    padding-top: 20px;
+    border-top: 4px solid #153e4d
+}
+
+.vin_title {
+    padding-bottom: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    color: #153e4d
+}
+
+.close-history {
+    cursor: pointer
+}
+
+.stm-single-listing-car-sidebar .report_button {
+    width: 100%;
+    margin-bottom: 3px
+}
+
+#request-stm_vim_history .modal-dialog {
+    width: 900px
+}
+
+#request-stm_vim_history .modal-content {
+    max-height: 80vh;
+    margin-top: 10vh;
+    overflow-y: auto
+}
+
+#request-stm_vim_history .modal-content h3 {
+    cursor: pointer
+}
+
+#stm_vim_history .modal-body {
+    padding: 26px !important
+}
+
+#stm_vim_history .vc_toggle:last-child, #stm_vim_history .vc_toggle_active {
+    border: none !important;
+    margin-bottom: 0 !important
+}
+
+#stm_vim_history .modal-header .close-history {
+    position: absolute;
+    top: 35px;
+    right: 32px;
+    transition: all .2s;
+    font-size: 47px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #6c98e1
+}
+
+#stm_vim_history .modal-header .close-history:hover {
+    color: orange
+}
+
+#stm_vim_history .accordion__title, #stm_vim_history .vc_toggle_content h6, #stm_vim_history .vc_toggle_content p {
+    color: #000 !important
+}
+
+.showVinHistory {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0
+}
+
+.loading2 {
+    z-index: 10000;
+    width: 80px;
+    height: 80px;
+    display: none;
+    position: fixed;
+    -webkit-transform: translate(-25%, -50%);
+    transform: translate(-25%, -50%);
+    top: 34%;
+    left: 50%
+}
+
+#error_message.activeError, .activeLoading, .activeSpan, .loading2.activeLoad2 {
+    display: block !important
+}
+
+#stm_motors_vin_decoder.activeVin {
+    margin-bottom: unset
+}
+
+.activeSell {
+    opacity: .2 !important
+}
+
+.error_vin {
+    border-color: #f22 !important;
+    color: #f22 !important
+}
+
+.success {
+    border-color: #1bc744 !important
+}
+
+button.report_button.stm-button {
+    width: 100% !important;
+    margin: 1px 0
+}
+
+.stm_admin_listing_auto_complete input {
+    height: 38px;
+    padding: 0 21px;
+    font-weight: 400;
+    border: 2px solid #eceff3;
+    font-size: 14px;
+    width: 70%;
+    outline: 0 !important;
+    vertical-align: top;
+}
+
+.stm_admin_listing_auto_complete button {
+    padding: 0 !important;
+    height: 40px !important;
+    width: 25%;
+    vertical-align: top;
+}
+
+#listing_auto_complete {
+    background-color: #23282d
+}
+
+#vin-decoder-form tbody {
+    display: flex;
+    flex-wrap: wrap;
+    width: 86%;
+    justify-content: space-between;
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+    font-size: 15px;
+    margin-top: -10px;
+    border-bottom: transparent
+}
+
+#vin-decoder-form .form-table {
+    margin-left: 30px;
+    width: auto
+}
+
+#vin-decoder-form th {
+    padding: 20px 10px
+}
+
+#vin-decoder-form tr {
+    width: 33.3%;
+    padding: 0 20px;
+    border-bottom: 1px solid #cccb5
+}
+
+#vin-decoder-form .inputGroup {
+    background-color: #fff;
+    display: block;
+    margin: 10px 0;
+    position: relative;
+    border: 1px solid #ddd
+}
+
+#vin-decoder-form .inputGroup label {
+    padding: 12px 30px;
+    width: 100%;
+    display: block;
+    text-align: left;
+    color: #3C454C;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    transition: color .2s ease-in;
+    overflow: hidden
+}
+
+#vin-decoder-form .inputGroup label:before {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    content: '';
+    background-color: #5562eb;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%) scale3d(1, 1, 1);
+    transform: translate(-50%, -50%) scale3d(1, 1, 1);
+    transition: all .3s cubic-bezier(.4, 0, .2, 1);
+    opacity: 0;
+    z-index: -1
+}
+
+#vin-decoder-form .inputGroup input, #vin-decoder-form .inputGroup label:after {
+    width: 32px;
+    height: 32px;
+    z-index: 2;
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    cursor: pointer
+}
+
+#vin-decoder-form .inputGroup label:after {
+    content: '';
+    border: 2px solid #D1D7DC;
+    background-color: #fff;
+    background-image: url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5.414 11L4 12.414l5.414 5.414L20.828 6.414 19.414 5l-10 10z' fill='%23fff' fill-rule='nonzero'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: 2px 3px;
+    border-radius: 50%;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    transition: all .2s ease-in
+}
+
+#vin-decoder-form .inputGroup input {
+    order: 1;
+    -webkit-transform: translateY(-50%);
+    transform: translateY(-50%);
+    visibility: hidden
+}
+
+#vin-decoder-form .inputGroup input:checked ~ label {
+    color: #fff
+}
+
+#vin-decoder-form .inputGroup input:checked ~ label:before {
+    -webkit-transform: translate(-50%, -50%) scale3d(56, 56, 1);
+    transform: translate(-50%, -50%) scale3d(56, 56, 1);
+    opacity: 1
+}
+
+#vin-decoder-form .inputGroup input:checked ~ label:after {
+    background-color: #54E0C7;
+    border-color: #54E0C7
+}
+
+#vin-decoder-form #wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 60%;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 36px;
+    margin-top: -25px
+}
+
+#vin-decoder-form .innerWrap {
+    width: 40%;
+    margin-left: 30px
+}
+
+#vin-decoder-form *, #vin-decoder-form ::after, #vin-decoder-form ::before {
+    box-sizing: border-box
+}
+
+#vin-decoder-form code {
+    background-color: #9AA3AC;
+    padding: 0 8px
+}
+
+#vin-decoder-form a.nav-tab.tabA.nav-tab-active:focus {
+    box-shadow: 0 0 0 0 #5b9dd9, 0 0 0 0 rgba(30, 140, 190, .8)
+}
+
+#vin-decoder-form h1 {
+    line-height: 1;
+    margin-top: 20px;
+    margin-left: 30px
+}
+
+#vin-decoder-form .tab-content {
+    width: 99%;
+    margin-top: -21px
+}
+
+#vin-decoder-form .tab-content .tab-pane {
+    float: left;
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding-bottom: 35px
+}
+
+#vin-decoder-form .tab-content > .tab-pane {
+    display: none
+}
+
+#vin-decoder-form .tab-content > .tab-pane.active {
+    display: block;
+    background-color: #fff;
+    box-shadow: 0 5px 4px -2px rgba(0, 0, 0, .15)
+}
+
+#vin-decoder-form .apikeyWrap {
+    box-sizing: content-box;
+    line-height: 43px;
+    width: 24%;
+    margin: -15px 0 8px 30px
+}
+
+#vin-decoder-form .tabA {
+    cursor: default;
+    background: #f1f1f1;
+    outline: 0 !important;
+    z-index: 1000;
+    padding: 15px;
+    color: #0073aa;
+    margin-left: 0;
+    margin-bottom: -2px;
+    margin-right: 3px
+}
+
+#vin-decoder-form .tabA:hover {
+    border-color: #eee #eee #ddd;
+    outline: 0 !important
+}
+
+#vin-decoder-form .tabA:focus {
+    color: #555;
+    cursor: default;
+    background: #fff;
+    outline: 0 !important
+}
+
+#vin-decoder-form .nav-tab-wrapper {
+    border: none
+}
+
+#vin-decoder-form .tabA.nav-tab-active {
+    background: #fff;
+    color: #000;
+    border-bottom: 1px solid #fff
+}
+
+#vin-decoder-form #submit {
+    width: 140px;
+    height: 50px;
+    background: #5562eb;
+    font-size: 15px
+}
+
+#vin-decoder-form #tab-1 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    min-height: 900px;
+    border-top: none;
+    margin-bottom: 20px
+}
+
+#vin-decoder-form #tab-1 .stm_vin_desc {
+    padding: 10px 20px 20px 30px;
+    margin-top: 30px;
+    margin-bottom: -15px
+}
+
+#vin-decoder-form #tab-2 {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    min-height: 900px;
+    border-top: none;
+    margin-bottom: 20px
+}
+
+.api_key, .stm-vin-options-table h2, .stm_display_helper h2, .stm_vin_desc {
+    font-family: 'Maven Pro', sans-serif;
+    text-shadow: 0 0 0;
+    color: #777;
+    margin-bottom: 25px
+}
+
+#vin-decoder-form .apikeyWrap.clearvin {
+    width: 80%
+}
+
+.api_key {
+    margin-top: 10px;
+    display: block;
+    width: 100%;
+    background-color: #fff;
+    height: 59px;
+    text-indent: 5px;
+    transition: all 1s ease
+}
+
+#toplevel_page_stm_vin_decoder_settings_audit, .active2 {
+    display: none
+}
+
+.vin_history input {
+    width: 80%
+}
+
+.stm-vin-options-table h2, .stm_display_helper h2 {
+    margin-top: 43px;
+    text-indent: 31px
+}
+
+.stm_vin_desc {
+    padding: 10px 20px 0 30px;
+    font-size: 14px;
+    line-height: 26px;
+    width: 85%
+}
+
+#postbox-container-2 {
+    transition: opacity 1s ease
+}
+
+#postbox-container-2.active-opacity {
+    opacity: .2 !important
+}
+
+#auto_complete_wrapper {
+    background: #0085ba;
+    margin: 20px 0;
+    width: 35%
+}
+
+#auto_complete_wrapper button {
+    padding: 12px 16px 0 0
+}
+
+#auto_complete_wrapper .toggle-indicator {
+    padding: 0 16px 10px 0;
+    color: #fff
+}
+
+#auto_complete_wrapper h2 {
+    padding: 15px 45px;
+    color: #fff
+}
+
+#auto_complete_wrapper h2 span {
+    border-color: rgba(255, 255, 255, .8)
+}
+
+#auto_complete_wrapper .inside {
+    padding: 2px 36px 20px
+}
+
+#auto_complete_wrapper .stm_admin_listing_auto_complete {
+    text-align: center
+}
+
+#auto_complete_wrapper input {
+    text-align: left !important
+}
+
+#auto_complete_wrapper .vin_title {
+    padding-bottom: 5px
+}
+
+#auto_complete_wrapper #stm_motor_vin_desc, #auto_complete_wrapper .handlediv {
+    color: #fff
+}
+
+.stm-admin-header {
+    background: #0073aa;
+    height: 106px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px
+}
+
+.stm-admin-header h1 {
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+    margin: 0 auto 0 0;
+    padding: 0
+}
+
+.stm-admin-header h1 a {
+    line-height: 64px;
+    vertical-align: top;
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none
+}
+
+.stm-admin-header a.stm-admin-header-nav {
+    color: #fff;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 20px
+}
+
+#stm-admin, #stm-admin li, #stm-admin p, #stm-admin ul {
+    font-size: 13px
+}
+
+.stm-dashboard-providers {
+    position: relative;
+    padding: 15px
+}
+
+.stm-dashboard-providers .stm-dashboard-provider {
+    position: relative;
+    float: left;
+    width: 340px;
+    height: 220px;
+    margin: 15px;
+    display: flex;
+    flex-flow: column;
+    opacity: .5
+}
+
+.stm-dashboard-providers .stm-dashboard-provider.nhtsa {
+    opacity: 1
+}
+
+.stm-dashboard-providers .stm-dashboard-provider-top {
+    height: 166px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px
+}
+
+.stm-dashboard-providers h2 {
+    color: #fff;
+    font-size: 22px;
+    margin: 20px 0 0;
+    font-weight: 600
+}
+
+.stm-dashboard-providers .stm-dashboard-provider-bottom {
+    background: #fff;
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    border: 1px solid #dbdbdb;
+    border-width: 0 1px 1px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px
+}
+
+.stm-dashboard-provider-bottom-state {
+    margin-right: auto;
+    font-size: 14px;
+    color: #23282d
+}
+
+.stm-dashboard-provider-bottom-state.active {
+    display: block;
+    width: 100px;
+    text-align: center;
+    height: 30px;
+    padding-top: 5px;
+    background: #90ee90;
+    border-color: #7e8993;
+    box-shadow: none;
+    border-style: solid;
+    -webkit-appearance: none;
+    border-radius: 3px;
+    white-space: nowrap;
+    font-weight: 700;
+    border-width: 1px;
+    color: #016087
+}
+
+.stm-dashboard-provider-top {
+    text-align: center
+}
+
+.titlep {
+    font-size: 25px;
+    color: red;
+    z-index: 10000;
+    position: relative;
+    top: -11px;
+    font-weight: 700;
+    right: -130px
+}
+
+a.provider_link {
+    text-decoration: none
+}
+
+@media screen and (max-width: 870px) {
+    #request-stm_vim_history .modal-dialog {
+        width: 95%
+    }
+}
+
+@media screen and (max-width: 1105px) {
+    #vin-decoder-form.innerWrap {
+        width: 100%
+    }
+
+    .apikeyWrap {
+        width: 56%
+    }
+
+    #vin-decoder-form tr {
+        width: 50%
+    }
+
+    .stm-vin-options-table .apikeyWrap {
+        width: 55%
+    }
+}
+
+@media screen and (max-width: 630px) {
+    .apikeyWrap {
+        width: 72%
+    }
+
+    #vin-decoder-form .nav-tab, #vin-decoder-form a.nav-tab.tabA {
+        margin: 0 !important;
+        width: 49%;
+        font-size: 13px;
+        border-bottom: none
+    }
+
+    #vin-decoder-form #wrap {
+        max-width: 78%
+    }
+}
+
+@media screen and (max-width: 450px) {
+    #vin-decoder-form #tab-1, #vin-decoder-form #tab-2, #vin-decoder-form .tabA {
+        width: 100%
+    }
+}
+
+.vintext {
+    font-size: 14px
+}
+
+#toplevel_page_stm_vin_decoders_settings img {
+    max-width: 25px !important;
+    width: 100% !important;
+    height: auto
+}
+
+[data-provider=israelvin] .titlep {
+    top: -1px
+}
+
+.notice-vin-fill, .notice-vin-fill:hover {
+    color: #ff0
+}
+
+.notice-fill-text, .stm-template-motorcycle #stm_motors_vin_decoder .vin {
+    color: #fff
+}
+
+.stm-template-motorcycle #stm_motors_vin_decoder .vin::-webkit-input-placeholder {
+    color: #fff
+}
+
+.stm-template-motorcycle #stm_motors_vin_decoder .vin::-moz-placeholder {
+    color: #fff
+}
+
+.stm-template-motorcycle #stm_motors_vin_decoder .vin::-ms-input-placeholder {
+    color: #fff
+}
+
+.stm-template-motorcycle #stm_motors_vin_decoder .vin::placeholder {
+    color: #fff
+}
+
+.elemimage .vinimg {
+    margin-top: 20px;
+    width: 70%
+}

@@ -1,0 +1,241 @@
+.vin_decoder_general_field {
+	padding: 24px 24px 32px;
+	width: 100%;
+	background: #fff;
+	margin-bottom: 10px;
+	border-radius: 10px;
+}
+
+.vin_decoder_general_title {
+	margin-top: 0;
+	margin-bottom: 8px;
+	font-size: 18px;
+	color: #23282D;
+}
+
+.vin_decoder_general_text {
+	margin-top: 0;
+	margin-bottom: 24px;
+	font-size: 13px;
+	color: #7F8E9A;
+}
+
+.vin_decoder_general_services {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0 -12px;
+	align-items: stretch;
+}
+
+.vin_decoder_general_service {
+	border: 1px solid #D5DBE5;
+	border-radius: 5px;
+	padding: 20px 15px 64px;
+	margin: 0 12px 28px;
+	width: calc(33.3333% - 24px);
+	position: relative;
+}
+
+.vin_decoder_general_service_title {
+	margin-top: 24px;
+	margin-bottom: 0;
+	color: #23282D;
+	font-size: 16px;
+}
+
+.vin_decoder_general_service_bottom {
+	border-top: 1px solid #D5DBE5;
+	padding: 12px 15px;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	display: flex;
+	background: #f7f9fc;
+	justify-content: space-between;
+	align-items: center;
+	border-bottom-left-radius: 5px;
+	border-bottom-right-radius: 5px;
+}
+
+.vin_decoder_general_service_bottom a {
+	color: #007AF1 !important;
+	text-decoration: none;
+	margin-left: auto;
+}
+
+.vin_decoder_general_service_bottom span {
+	border: 1px solid #15BC47;
+	border-radius: 4px;
+	text-transform: uppercase;
+	color: #fff;
+	background: #18D551;
+	font-size: 12px;
+	line-height: 20px;
+	padding: 0 4px;
+}
+
+.wpcfto-box.vin_decoder_general {
+	display: block !important;
+	background: transparent;
+}
+
+.vin-decoder-providers-title {
+	display: flex;
+	padding-top: 8px;
+	padding-bottom: 8px;
+	margin-bottom: 24px;
+}
+
+.vin-decoder-providers-title h2 {
+	font-size: 18px;
+	color: #23282D;
+	margin-top: 0;
+	margin-bottom: 8px;
+}
+
+.vin-decoder-providers-title p {
+	color: #8C99A5;
+	font-size: 13px;
+	margin: 0;
+}
+
+.vin-decoder-providers-title .logo {
+	margin-left: auto;
+}
+
+.vin-decoder-providers-title .left {
+	padding-right: 16px;
+}
+
+.vin_decoder_api_options_title {
+	width: 100%;
+	margin-bottom: 24px;
+}
+
+.wpcfto-box-vin_decoder_api_options h2 {
+	font-size: 18px;
+	color: #23282D;
+	margin-top: 0;
+	margin-bottom: 8px;
+}
+
+.wpcfto-box-vin_decoder_api_options p {
+	color: #8C99A5;
+	font-size: 13px;
+	margin: 0;
+}
+
+.wpcfto-box-vin_decoder_api_options {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.wpcfto-box-vin_decoder_api_options .wpcfto-box-select {
+	width: calc(33.3% - 12px) !important;
+	margin: 0 5px 0 !important;
+}
+
+.wpcfto-box-vin_decoder_api_options .wpcfto-box-select .wpcfto_generic_field__select {
+	display: block;
+}
+
+.wpcfto-box-vin_decoder_api_options .wpcfto-box-select .wpcfto-field-content, .wpcfto-box-vin_decoder_api_options .wpcfto-box-select .wpcfto-field-aside  {
+	width: 100%;
+	padding: 0;
+}
+
+.wpcfto_group_started .wpcfto-box-vin_decoder_api_options .wpcfto-box-select .wpcfto-field-aside {
+	width: 100%;
+	margin-bottom: 14px;
+}
+
+.wpcfto-box-vin_decoder_api_options .wpcfto-box-select .wpcfto-field-aside label {
+	display: block;
+	font-weight: 700;
+	word-break: break-all;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	overflow: hidden;
+}
+
+.vindecoder_api_input {
+	flex-wrap: wrap;
+}
+
+.vindecoder_api_status {
+	width: 100%;
+	background: green;
+	padding: 14px 32px !important;
+	margin: 0 !important;
+	border-radius: 5px;
+	font-size: 14px;
+	color: #fff;
+}
+
+.vindecoder_api_status.error {
+	background: #EB3234;
+}
+
+.vindecoder_api_status_ok {
+	position: absolute;
+	top: 50%;
+	right: 16px;
+	transform: translateY(-50%);
+	display: none;
+}
+
+.wpcfto-box.vin_decoder_api_active {
+	display: none !important;
+}
+
+.vin_decoder_installation_title, .stm_metaboxes_grid .vin_decoder_shortcode .wpcfto_generic_field label.wpcfto-field-aside__label {
+	font-size: 18px;
+	font-weight: 700;
+	color: #23282D;
+	line-height: 22px;
+	margin-bottom: 8px;
+	margin-top: 0;
+}
+
+.vin_decoder_installation ul li, .vin_decoder_installation p {
+	font-size: 13px;
+	color: #7F8E9A;
+	font-weight: 300;
+	margin-bottom: 0;
+}
+
+.vin_decoder_installation img {
+	width: 100%;
+	margin-top: 24px;
+}
+
+.vin_decoder_elementor_wpbakery {
+	flex-wrap: wrap;
+	background-color: transparent !important;
+}
+
+#vin_decoder_providers_installation .wpcfto-box.wpcfto_group_started .container {
+	padding: 24px;
+}
+
+.vin_decoder_elementor_wpbakery .vin_decoder_installation + .vin_decoder_installation {
+	margin-top: 10px;
+}
+
+.vin_decoder_elementor_wpbakery .vin_decoder_installation {
+	padding: 24px;
+	background: #fff;
+	border-radius: 5px;
+	width: 100%;
+}
+
+.wpcfto-box-vin_decoder_installation {
+	padding: 24px;
+}
+
+.mvl_pro {
+	width: 30px;
+	height: 16px;
+	background: url('../../img/pro_icon.svg') no-repeat center top / contain;
+}

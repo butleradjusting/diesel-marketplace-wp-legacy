@@ -1,0 +1,3532 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Motors – Car Dealer, Classifieds & Listing Pro\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-12-17 05:47+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6.14; wp-6.7.1\n"
+"X-Domain: motors-car-dealership-classified-listings-pro"
+
+#. number of remaining photos
+#: templates/car-filter-loop.php:55
+#: templates/elementor/widgets/listings-grid.php:192
+#: templates/elementor/widgets/listings-carousel.php:199
+msgid "%d more photo"
+msgid_plural "%d more photos"
+msgstr[0] ""
+msgstr[1] ""
+
+#. post title
+#: templates/elementor/widgets/single-listing/gallery-carousel-mini.php:62
+#, php-format
+msgid "%s full"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:130
+msgid "-1 will show all cars from category"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:97
+#: elementor/inc/Widgets/TestimonialsCarousel.php:112
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:94
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:112
+msgid "1 item"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_installation.php:7
+msgid ""
+"1. Upload Motors VIN Decoder Pro plugin to the `/wp-content/plugins/` "
+"directory"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:142
+msgid "123-456-7890"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:96
+#: elementor/inc/Widgets/TestimonialsCarousel.php:111
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:95
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:113
+msgid "2 items"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_installation.php:10
+msgid "2. Activate the plugin through the \"Plugins\" menu in WordPress"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:121
+msgid "213x142"
+msgstr ""
+
+#: elementor/inc/Widgets/ImageCarousel.php:71
+msgid "270x180"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:95
+#: elementor/inc/Widgets/TestimonialsCarousel.php:110
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:96
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:114
+msgid "3 items"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_installation.php:13
+msgid "3. select provider in settings page"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:97
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:115
+msgid "4 items"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:98
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:116
+msgid "5 items"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:99
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:117
+msgid "6 items"
+msgstr ""
+
+#: addons/VinDecoder/providers/Vin_Eu_Decoder.php:73
+#: addons/VinDecoder/providers/Vin_Eu_History_Decoder.php:16
+msgid ""
+"<a href=\"https://vindecoder.eu/api/\">Vindecoder.eu</a> provides PAID API "
+"Service for Car Specifications. Also, here you can <a href=\"https:"
+"//vindecoder.eu/login\">Register a Dealer Account</a> and get API Keys."
+msgstr ""
+
+#: addons/VinDecoder/providers/Clear_Vin_Decoder.php:58
+msgid ""
+"<a href=\"https://www.clearvin.com/en/\">Clearvin.com</a> provides PAID API "
+"Service for Car Specifications.\n"
+"Also, here you can <a href=\"https://www.clearvin.com/en/dealer/\">Register "
+"a Dealer Account</a> and get API."
+msgstr ""
+
+#: addons/VinDecoder/providers/Market_Check_Decoder.php:76
+msgid ""
+"<a href=\"https://www.marketcheck.com/\">MarketCheck</a> provides PAID API "
+"Service. Here you can get more information about <a href=\"https://www."
+"marketcheck.com/pricing#automotive\">API Pricing.</a> Here you can - <a "
+"href=\"https://universe.marketcheck.com/login\">Register the Account</a> and "
+"get API Keys."
+msgstr ""
+
+#: addons/VinDecoder/providers/Vin_Audit_History_Decoder.php:21
+#: addons/VinDecoder/providers/Vin_Audit_Decoder.php:75
+msgid ""
+"<a href=\"https://www.vinaudit.com/\">VinAudit</a> provides PAID API Service "
+"for Car Specifications. Here you can get more information about <a "
+"href=\"https://www.vinaudit.com/dealers?r=cG1Ac3R5bGVtaXh0aGVtZXMuY29t\">"
+"Dealers Program.</a> Also, here you can <a href=\"https://www.vinaudit."
+"com/p/register.php?p=6e9e0cad&vin=1VXBR12EXCP901213&uid=dealer_151\">"
+"Register a Dealer Account</a> and get API Keys."
+msgstr ""
+
+#: templates/saved-search/saved-search-button.php:16
+msgid "A search with these parameters has already been saved."
+msgstr ""
+
+#: elementor/inc/Widgets/SellYourCar.php:44
+msgid "Accent Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:181
+#: elementor/inc/Widgets/ListingsCarousel.php:196
+#: elementor/inc/Widgets/ImageCarousel.php:122
+#: elementor/inc/Widgets/TestimonialsCarousel.php:151
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:72
+msgid "Accept mouse events like touch events (click and drag to change slides)"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:51
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:164
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:76
+#: templates/elementor/widgets/single-listing/actions.php:16
+msgid "Actions"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_providers_title.php:53
+msgid "Activate API Method"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_general_field.php:39
+#: elementor/inc/Widgets/CarListingTabs.php:445
+#: elementor/inc/Widgets/ListingsList.php:179
+msgid "Active"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:149
+msgid "Active Listing Border Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:319
+msgid "Active Tab Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:309
+msgid "Active Tab Line Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:330
+msgid "Active Tab Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:204
+#: elementor/inc/Widgets/HeroBanner.php:185
+msgid "Add Button Icon"
+msgstr ""
+
+#: templates/car-filter-loop.php:93
+#: templates/listing-cars/listing-directive-list-loop-actions.php:70
+#: templates/elementor/widgets/single-listing/actions.php:144
+msgid "Add to compare"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/actions.php:42
+msgid "ADDED: "
+msgstr ""
+
+#: templates/saved-search/saved-searches.php:35
+msgid "Additional Features"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:60
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:64
+msgid "Address"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:99
+msgid "Address Content"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:76
+msgid "Address Icon"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:111
+msgid "Address Settings"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:89
+msgid "Address Title"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:100
+msgid "Advertisement Image"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:132
+msgid "Advertisement Link"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:92
+msgid "Advertising"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:119
+msgid "Advertising position"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:138
+msgid "Ajax Loading"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:241
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:487
+msgid "Alignment"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:80
+msgid "Amount"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:91
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:154
+msgid "and"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:118
+msgid "Animated Arrow"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:212
+#: elementor/inc/Widgets/ImageCarousel.php:136
+#: elementor/inc/Widgets/HeroSlider.php:240
+#: elementor/inc/Widgets/TestimonialsCarousel.php:166
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:87
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:121
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:80
+msgid "Animation Speed"
+msgstr ""
+
+#: addons/VinDecoder/functions.php:56
+msgid "API error connection, invalid key"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_api_options.php:27
+msgid "API integrations select listing categories to autofill."
+msgstr ""
+
+#: addons/VinDecoder/providers/Vin_Audit_History_Decoder.php:99
+#: addons/VinDecoder/providers/Market_Check_Decoder.php:184
+#: addons/VinDecoder/providers/Vin_Audit_Decoder.php:167
+#: addons/VinDecoder/providers/Vin_Eu_Decoder.php:290
+#: addons/VinDecoder/providers/Vin_Eu_History_Decoder.php:136
+msgid "API Key"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_api_options.php:24
+msgid "API Options"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_general_field.php:18
+msgid "API Providers delivering detailed vehicle specs through VIN decoding."
+msgstr ""
+
+#: addons/VinDecoder/VinDecoderMain.php:270
+msgid "Api Status"
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_template.php:14
+msgid "APPLY"
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_admin_page.php:9
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:148
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:39
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:84
+msgid "Apply"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:62
+msgid "Arrow Banner"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:369
+msgid "Arrow Bottom In Pixels"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:359
+msgid "Arrow Bottom Offset"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:290
+msgid "Arrow Direction"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:392
+msgid "Arrow Left In Pixels"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:381
+msgid "Arrow Left Offset"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:347
+msgid "Arrow Right In Pixels"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:337
+msgid "Arrow Right Offset"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:325
+msgid "Arrow Top In Pixels"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:314
+msgid "Arrow Top Offset"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:44
+msgid "Attribute Boxes"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:289
+#: elementor/inc/Widgets/TestimonialsCarousel.php:399
+#: elementor/inc/Widgets/TestimonialsCarousel.php:499
+msgid "Author name"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:711
+msgid "Author Name Color"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:831
+msgid "Author Name Text Style"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:408
+msgid "Author Position"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:722
+msgid "Author Position Color"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:840
+msgid "Author Position Text Style"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:298
+msgid "Author Vehicle Model"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:848
+msgid "Author Vehicle Model Text Style"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:202
+#: elementor/inc/Widgets/ListingsCarousel.php:203
+#: elementor/inc/Widgets/ImageCarousel.php:129
+#: elementor/inc/Widgets/HeroSlider.php:251
+#: elementor/inc/Widgets/TestimonialsCarousel.php:158
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:98
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:132
+msgid "Autoplay"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:190
+msgid "available"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:517
+#: elementor/inc/Widgets/ListingsList.php:164
+#: elementor/inc/Widgets/ListingsList.php:189
+#: elementor/inc/Widgets/SingleListing/Price.php:56
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:111
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:187
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:96
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:154
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:347
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:428
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:698
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:779
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1049
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1141
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1459
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1539
+msgid "Background"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:287
+#: addons/SavedSearch/includes/SavedSearchWidget.php:365
+#: elementor/inc/Widgets/CarListingTabs.php:421
+#: elementor/inc/Widgets/CarListingTabs.php:452
+msgid "Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:196
+#: elementor/inc/Widgets/SingleListing/Actions.php:248
+#: elementor/inc/Widgets/SingleListing/Actions.php:305
+msgid "Background color"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:643
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:308
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:237
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:557
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:908
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1318
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1667
+msgid "Border"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:145
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:221
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:127
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:185
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:384
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:465
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:735
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:816
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1097
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1189
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1495
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1575
+msgid "Border Color"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:701
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:732
+msgid "Border color"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:307
+#: addons/SavedSearch/includes/SavedSearchWidget.php:384
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:448
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:613
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:331
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:246
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:584
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:935
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1345
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1694
+msgid "Border Radius"
+msgstr ""
+
+#: elementor/inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:40
+#: elementor/inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:80
+msgid "Bottom"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:632
+msgid "Bottom border color"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:608
+msgid "Bottom border size"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:539
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:137
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:195
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:747
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:828
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1109
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1201
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1507
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1587
+msgid "Box Shadow"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:156
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:232
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:396
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:477
+msgid "Box shadow"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:82
+msgid "Boxed"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:138
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:479
+msgid "Button"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:116
+msgid "Button Alignment"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:43
+#: elementor/inc/Widgets/LoanCalculator.php:291
+msgid "Button Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/PlayVideo.php:57
+msgid "Button color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:509
+msgid "Button Colors"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:681
+msgid "Button extra colors"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:723
+#: elementor/inc/Widgets/HeroSlider.php:1184
+#: elementor/inc/Widgets/HeroSlider.php:1446
+#: elementor/inc/Widgets/HeroBanner.php:722
+msgid "Button Icon Color"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:734
+#: elementor/inc/Widgets/HeroSlider.php:1195
+#: elementor/inc/Widgets/HeroSlider.php:1457
+#: elementor/inc/Widgets/HeroBanner.php:733
+msgid "Button Icon Size"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:188
+#: elementor/inc/Widgets/HeroBanner.php:171
+msgid "Button Link"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:759
+#: elementor/inc/Widgets/HeroSlider.php:1220
+#: elementor/inc/Widgets/HeroSlider.php:1482
+#: elementor/inc/Widgets/HeroBanner.php:758
+msgid "Button Padding"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:37
+#: elementor/inc/Widgets/HeroSlider.php:675
+#: elementor/inc/Widgets/HeroSlider.php:1136
+#: elementor/inc/Widgets/HeroSlider.php:1398
+#: elementor/inc/Widgets/HeroBanner.php:674
+msgid "Button Text"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:50
+#: elementor/inc/Widgets/LoanCalculator.php:301
+#: elementor/inc/Widgets/HeroSlider.php:712
+#: elementor/inc/Widgets/HeroSlider.php:1173
+#: elementor/inc/Widgets/HeroSlider.php:1435
+#: elementor/inc/Widgets/HeroBanner.php:711
+msgid "Button Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:196
+#: elementor/inc/Widgets/HeroBanner.php:178
+msgid "Button Title"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:67
+msgid "Buttons"
+msgstr ""
+
+#: templates/elementor/widgets/listings-grid.php:284
+#: templates/elementor/widgets/listings-carousel.php:288
+msgid "BUY ONLINE"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:86
+#: templates/elementor/widgets/calculator-inline.php:79
+#: templates/elementor/widgets/calculator-horizontal.php:76
+msgid "Calculate"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:922
+msgid "Call to Action"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:271
+msgid "Call to action"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:276
+msgid "Call-to-Action"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/actions.php:164
+msgid "Car brochure"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/CarMPG.php:34
+msgid "Car MPG"
+msgstr ""
+
+#: templates/elementor/widgets/listings-search-tabs.php:102
+msgid "Car reviews"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/CarGuru.php:35
+#: templates/elementor/widgets/single-listing/car-guru.php:21
+msgid "CarGurus"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:162
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:302
+msgid "Carousel"
+msgstr ""
+
+#: elementor/inc/Widgets/ImageCarousel.php:62
+msgid "Carousel Images"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:75
+msgid "Carousel title"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:122
+#: elementor/inc/Widgets/CarListingTabs.php:200
+#: templates/elementor/widgets/listings-categories-masonry.php:89
+msgid "cars"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:129
+msgid "Cars Per Load"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:69
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:108
+msgid "Categories"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:102
+msgid "Category"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:491
+msgid "Category Icons Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:502
+msgid "Category Icons Position"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:474
+msgid "Category Margins"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:514
+msgid "Category Name Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:524
+msgid "Category Name Font Size"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:249
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:495
+#: elementor/inc/Widgets/HeroSlider.php:109
+#: elementor/inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:36
+#: elementor/inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:76
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:31
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:77
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:123
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:169
+msgid "Center"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingData.php:70
+msgid "Certified Logo 1"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingData.php:77
+msgid "Certified Logo 2"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:69
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:143
+msgid "CHAT VIA WHATSAPP"
+msgstr ""
+
+#: templates/admin/notices/compatibility.php:17
+msgid "Check Compatibility:"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:451
+msgid "Choose"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:93
+#: elementor/inc/Widgets/HeroBanner.php:70
+msgid "Choose Image"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/car-mpg.php:16
+msgid "city mpg"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:81
+msgid "Classic"
+msgstr ""
+
+#: addons/VinDecoder/providers/Clear_Vin_Decoder.php:57
+msgid "Clearvin.com"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:180
+#: elementor/inc/Widgets/ListingsCarousel.php:195
+#: elementor/inc/Widgets/ImageCarousel.php:121
+#: elementor/inc/Widgets/TestimonialsCarousel.php:150
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:71
+msgid "Click & Drag"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:146
+msgid "Clickable items"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:120
+msgid "Cluster Image"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:789
+#: elementor/inc/Widgets/CarListingTabs.php:876
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:292
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:204
+msgid "Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:293
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:134
+msgid "Colors"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:68
+msgid "Columns"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:283
+msgid "Common"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:80
+msgid "Compact"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:177
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:89
+msgid "Compare"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:121
+msgid "Comparison"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:56
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:149
+msgid "Contact Info"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:70
+msgid "Contact Information"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:189
+msgid "Contact Tabs"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:43
+msgid "Contact tabs"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:363
+msgid "Container Background Color"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:32
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:96
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:20
+#: elementor/inc/Widgets/ArrowBanner.php:78
+#: elementor/inc/Widgets/TestimonialsCarousel.php:279
+#: elementor/inc/Widgets/TestimonialsCarousel.php:389
+#: elementor/inc/Widgets/TestimonialsCarousel.php:489
+msgid "Content"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:943
+msgid "Content Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:396
+msgid "Content Color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:927
+msgid "Content Padding"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:954
+#: elementor/inc/Widgets/TestimonialsCarousel.php:701
+msgid "Content Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:427
+#: elementor/inc/Widgets/TestimonialsCarousel.php:819
+msgid "Content Text Style"
+msgstr ""
+
+#: templates/elementor/widgets/posts-grid/posts-grid-loop.php:79
+msgid "Continue reading"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_api_inputs.php:63
+#: addons/VinDecoder/nuxy-templates/vin_decoder_api_active.php:26
+msgid "Copied"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:397
+#: elementor/inc/Widgets/HeroSlider.php:858
+#: elementor/inc/Widgets/HeroBanner.php:316
+msgid "Currency"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_api_options.php:29
+msgid "Custom Fields"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingData.php:39
+msgid "Data"
+msgstr ""
+
+#: addons/VinDecoder/providers/Israel_Vin_Decoder.php:210
+msgid ""
+"Databases of the Ministry of Transportation in the areas of driving and "
+"vehicle licensing, maintenance of vehicles and transportation products, "
+"public transportation <a href=\"https://data.gov.il/dataset/degem-rechev-"
+"wltp\">Israel Government database</a> provides FREE API Service for Products "
+"and models of private and commercial vehicles Specification ."
+msgstr ""
+
+#: addons/VinDecoder/providers/Israel_Vin_Decoder.php:209
+msgid "Databases of the Ministry of Transportation of Israel"
+msgstr ""
+
+#: addons/VinDecoder/providers/Clear_Vin_Decoder.php:123
+msgid "Date"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:83
+#: elementor/inc/Widgets/HeroBanner.php:84
+#: elementor/inc/Widgets/SingleListing/Actions.php:66
+msgid "Default"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:73
+msgid "Default Down Payment Type"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:79
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:118
+msgid "Default Icon"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:57
+msgid "Default Interest Rate"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:59
+msgid "Default Listing type"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:65
+msgid "Default Loan Term"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:315
+msgid "Default style"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:235
+msgid "Delay between transitions (in ms)"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:235
+#: elementor/inc/Widgets/ImageCarousel.php:153
+#: elementor/inc/Widgets/HeroSlider.php:266
+#: elementor/inc/Widgets/TestimonialsCarousel.php:183
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:113
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:147
+msgid "Delay between transitions in milliseconds"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:319
+msgid "Delimiter color"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:513
+#: elementor/inc/Widgets/HeroSlider.php:974
+#: elementor/inc/Widgets/HeroBanner.php:472
+msgid "Delimiter Margin"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:484
+#: elementor/inc/Widgets/HeroSlider.php:945
+#: elementor/inc/Widgets/HeroBanner.php:433
+msgid "Delimiter Month"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:180
+#: elementor/inc/Widgets/HeroSlider.php:618
+#: elementor/inc/Widgets/HeroSlider.php:1079
+#: elementor/inc/Widgets/HeroSlider.php:1341
+#: elementor/inc/Widgets/HeroBanner.php:164
+#: elementor/inc/Widgets/HeroBanner.php:617
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:107
+msgid "Description"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:664
+#: elementor/inc/Widgets/HeroSlider.php:1125
+#: elementor/inc/Widgets/HeroSlider.php:1387
+#: elementor/inc/Widgets/HeroBanner.php:663
+msgid "Description Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:268
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:423
+msgid "Description color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:279
+msgid "Description Content Padding"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:1323
+#: elementor/inc/Widgets/HeroBanner.php:288
+msgid "Description Margin"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:233
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:388
+msgid "Description Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:80
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:119
+msgid "Displays when selected category has no icon"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:321
+msgid "Divider Color"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:75
+#: templates/elementor/widgets/calculator-inline.php:71
+#: templates/elementor/widgets/calculator-horizontal.php:71
+msgid "Down Payment"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:91
+msgid "Down Payment Amount"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:174
+#: templates/elementor/widgets/calculator-inline.php:187
+#: templates/elementor/widgets/calculator-horizontal.php:179
+msgid "Down payment can not be more than vehicle price"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:98
+msgid "Down Payment Percent (%)"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:82
+#: templates/elementor/widgets/single-listing/gallery-carousel.php:141
+#: templates/elementor/widgets/single-listing/actions.php:161
+#: templates/elementor/widgets/single-listing/gallery-mosaic.php:35
+msgid "Download brochure"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:223
+msgid "Duration of transition between slides (in ms)"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/mvl_vin_decoder_elementor_wpbakery.php:3
+msgid "Elementor"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:96
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:102
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:684
+msgid "Email"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsList.php:100
+msgid "Enable pagination"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:259
+#: elementor/inc/Widgets/ListingsCarousel.php:253
+#: elementor/inc/Widgets/ImageCarousel.php:171
+#: elementor/inc/Widgets/TestimonialsCarousel.php:201
+msgid "Enables autoplay in reverse direction"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_api_inputs.php:62
+#: addons/VinDecoder/nuxy-templates/vin_decoder_api_active.php:25
+msgid "Enter"
+msgstr ""
+
+#: elementor/inc/Widgets/ImageCarousel.php:73
+#: elementor/inc/Widgets/TestimonialsCarousel.php:125
+msgid ""
+"Enter image size. Example: thumbnail, medium, large, full or other sizes "
+"defined by current theme. Alternatively enter image size in pixels: 200x100 "
+"(Width x Height). Leave empty to use \"thumbnail\" size."
+msgstr ""
+
+#: templates/user/private/password-recovery.php:36
+msgid "Enter new password"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:129
+msgid "Enter placeholder"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:70
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:109
+msgid "Enter slug of listing category"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:149
+msgid "Enter text"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:91
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:154
+msgid "Enter text with shortcodes like"
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_template.php:12
+msgid "Enter VIN..."
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_admin_page.php:7
+msgid "Enter VIN...."
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:128
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:33
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:81
+msgid "Enter your VIN to check"
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_admin_page.php:3
+#: addons/VinDecoder/templates/stm_auto_complete_template.php:8
+msgid "Enter your VIN to Import vehicle details"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:168
+#: elementor/inc/Widgets/PostsGrid.php:198
+msgid "Excerpt Text Color"
+msgstr ""
+
+#: addons/SocialLogin/Providers/Facebook.php:60
+msgid "Facebook"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:193
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:105
+msgid "Favorite"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/gallery-carousel.php:37
+#: templates/elementor/widgets/single-listing/gallery-mosaic.php:19
+msgid "Featured Listing"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:221
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:133
+msgid "Featured listing label"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:279
+msgid "Flip Arrow"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/mvl_vin_decoder_elementor_wpbakery.php:6
+msgid ""
+"For elementor place use VIN Decoder Input element in pages where you want to "
+"display VIN Decoder Input Field. Please see image."
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:118
+msgid "Form Input"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:175
+msgid "Found Cars Icon"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:348
+msgid "Found Cars Icon Color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:385
+msgid "Found Cars Icon Margin"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:360
+msgid "Found Cars Icon Size"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:337
+msgid "Found Cars Number Color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:188
+msgid "Found Cars Prefix"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:198
+msgid "Found Cars Suffix"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:60
+msgid "Full"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:92
+msgid "Full Phone"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:58
+msgid "Gallery Carousel"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:54
+msgid "Gallery Carousel Mini"
+msgstr ""
+
+#: templates/elementor/widgets/image-carousel.php:42
+msgid "Gallery image"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:43
+msgid "Gallery Mosaic"
+msgstr ""
+
+#: addons/VinDecoder/VinDecoderMain.php:117
+#: elementor/inc/Widgets/PostsGrid.php:56
+#: elementor/inc/Widgets/PostsGrid.php:141 elementor/inc/Widgets/Info.php:60
+#: elementor/inc/Widgets/Info.php:128
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:94
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:266
+#: elementor/inc/Widgets/ListingsCarousel.php:69
+#: elementor/inc/Widgets/ListingsCarousel.php:273
+#: elementor/inc/Widgets/PlayVideo.php:45
+#: elementor/inc/Widgets/LoanCalculator.php:52
+#: elementor/inc/Widgets/ContactTabs.php:52
+#: elementor/inc/Widgets/CarListingTabs.php:85
+#: elementor/inc/Widgets/CarListingTabs.php:321
+#: elementor/inc/Widgets/ListingsList.php:60
+#: elementor/inc/Widgets/ImageCarousel.php:57
+#: elementor/inc/Widgets/ListingsGrid.php:51
+#: elementor/inc/Widgets/HeroSlider.php:72
+#: elementor/inc/Widgets/InventorySortBy.php:52
+#: elementor/inc/Widgets/HeroBanner.php:65
+#: elementor/inc/Widgets/SingleListing/CarMPG.php:42
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:63
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:63
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:103
+#: elementor/inc/Widgets/SingleListing/Actions.php:59
+#: elementor/inc/Widgets/SingleListing/Actions.php:141
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:52
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:135
+#: elementor/inc/Widgets/SingleListing/CarGuru.php:43
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:64
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:158
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:66
+#: elementor/inc/Widgets/SingleListing/Price.php:40
+#: elementor/inc/Widgets/SingleListing/ListingData.php:47
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:63
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:59
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:106
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:58
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:56
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:208
+msgid "General"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:71
+msgid "Genral"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:57
+msgid "Grid title"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:86
+msgid "Group Title Tag"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:90
+msgid "Header Text"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:245
+msgid "Heading 1"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:246
+msgid "Heading 2"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:247
+msgid "Heading 3"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:248
+msgid "Heading 4"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:249
+msgid "Heading 5"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:250
+msgid "Heading 6"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:212
+msgid "Heading color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:235
+msgid "Heading margin"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:136
+msgid "Heading Tag"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:222
+msgid "Heading typography"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:199
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:332
+#: elementor/inc/Widgets/ArrowBanner.php:130
+msgid "Height"
+msgstr ""
+
+#: templates/saved-search/saved-search-email.php:16
+msgid "Hello"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:90
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:153
+msgid "Hello, I am interested in your"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroBanner.php:49
+msgid "Hero Banner"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:63
+msgid "Hero Slider"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:107
+msgid "Hide"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:156
+msgid "Hide Found Cars block on mobile"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:121
+msgid "Horizontal"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:96
+msgid "Horizontal Align"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:336
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:421
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:571
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:725
+#: elementor/inc/Widgets/PostsGrid.php:180
+#: elementor/inc/Widgets/CarListingTabs.php:717
+#: elementor/inc/Widgets/CarListingTabs.php:869
+#: elementor/inc/Widgets/SingleListing/Actions.php:211
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:180
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:147
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:421
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:772
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1134
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1532
+msgid "Hover"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://stylemixthemes.com/"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/car-mpg.php:23
+msgid "hwy mpg"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:49
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:156
+#: elementor/inc/Widgets/Info.php:90
+#: elementor/inc/Widgets/LoanCalculator.php:152
+#: elementor/inc/Widgets/CarListingTabs.php:236
+#: elementor/inc/Widgets/SingleListing/CarMPG.php:47
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:254
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:77
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:117
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:166
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:76
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:372
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:72
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:71
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:287
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:70
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:120
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:162
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:184
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:628
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:979
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1389
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1738
+msgid "Icon"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/CarMPG.php:100
+msgid "Icon Background Color"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:263
+#: addons/SavedSearch/includes/SavedSearchWidget.php:343
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:712
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:743
+#: elementor/inc/Widgets/ContactTabs.php:374
+#: elementor/inc/Widgets/TestimonialsCarousel.php:732
+#: elementor/inc/Widgets/SingleListing/CarMPG.php:88
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:195
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:122
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:198
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:118
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:106
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:164
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:371
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:452
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:722
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:803
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1060
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1152
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1470
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1550
+msgid "Icon Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:221
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:305
+msgid "Icon color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:405
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:335
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:663
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1014
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1424
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1773
+msgid "Icon Margin"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:63
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:180
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:320
+msgid "Icon Position"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:166
+#: elementor/inc/Widgets/LoanCalculator.php:178
+#: elementor/inc/Widgets/ContactTabs.php:269
+#: elementor/inc/Widgets/SingleListing/CarMPG.php:63
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:141
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:171
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:267
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:196
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:317
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:179
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:380
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:139
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:295
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:637
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:988
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1398
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1747
+msgid "Icon Size"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:178
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:163
+msgid "Icon Solor"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:82
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:200
+msgid "Icon Spacing"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:145
+#: elementor/inc/Widgets/TestimonialsCarousel.php:261
+#: elementor/inc/Widgets/TestimonialsCarousel.php:371
+#: elementor/inc/Widgets/TestimonialsCarousel.php:481
+msgid "Image"
+msgstr ""
+
+#: elementor/inc/Widgets/ImageCarousel.php:49
+msgid "Image Carousel"
+msgstr ""
+
+#: templates/elementor/widgets/image-carousel.php:39
+msgid "Image full version"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:368
+#: elementor/inc/Widgets/CarListingTabs.php:486
+#: elementor/inc/Widgets/ListingsList.php:119
+#: elementor/inc/Widgets/ListingsGrid.php:316
+msgid "Image Height"
+msgstr ""
+
+#: elementor/inc/Widgets/ImageCarousel.php:70
+#: elementor/inc/Widgets/TestimonialsCarousel.php:120
+msgid "Image Size"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:165
+#: elementor/inc/Widgets/CarListingTabs.php:208
+#: elementor/inc/Widgets/ListingsList.php:107
+#: elementor/inc/Widgets/ListingsGrid.php:147
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:127
+msgid "Image size"
+msgstr ""
+
+#: templates/admin/notices/compatibility.php:10
+msgid "Important!"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:57
+#: templates/elementor/widgets/single-listing/actions.php:136
+msgid "in compare list"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:341
+msgid "Inactive Tabs Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:352
+msgid "Inactive Tabs Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:110
+#: elementor/inc/Widgets/ListingsList.php:93
+#: elementor/inc/Widgets/ListingsGrid.php:127
+msgid "Include Sold Listings"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:72
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:57
+msgid "Include videos"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:170
+#: elementor/inc/Widgets/ListingsCarousel.php:210
+#: elementor/inc/Widgets/ImageCarousel.php:114
+#: elementor/inc/Widgets/HeroSlider.php:232
+#: elementor/inc/Widgets/TestimonialsCarousel.php:132
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:113
+msgid "Infinite Loop"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:52 elementor/inc/Widgets/Info.php:189
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:174
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:297
+msgid "Info"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:1249
+#: elementor/inc/Widgets/HeroSlider.php:1500
+#: elementor/inc/Widgets/HeroBanner.php:797
+msgid "Info Block Background"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:1238
+#: elementor/inc/Widgets/HeroBanner.php:776
+msgid "Info Block Border Color"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:104
+#: elementor/inc/Widgets/HeroBanner.php:94
+msgid "Info Block Position"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroBanner.php:81
+msgid "Info Block Style"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:119
+msgid "Info Data"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:125
+msgid "Inline"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:57
+msgid "Input Background Color"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:233
+msgid "Input Field"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:31
+msgid "Input placeholder"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:64
+msgid "Input Text Color"
+msgstr ""
+
+#: includes/libraries/compatibility/main.php:23
+msgid "Install"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_installation.php:3
+msgid "Installation"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Price.php:87
+msgid "Instant Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Price.php:97
+msgid "Instant Text Color"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:56
+#: templates/elementor/widgets/calculator-inline.php:52
+#: templates/elementor/widgets/calculator-horizontal.php:51
+msgid "Interest rate"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:235
+msgid "Inventory Link Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:90
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:153
+msgid "Is it available for rent?"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:278
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:263
+msgid "Item Border"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:321
+msgid "Item Box background"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:304
+msgid "Item Box border radius"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:288
+msgid "Item Box padding"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:348
+msgid "Item Count Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:362
+msgid "Item Font Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:374
+msgid "Item Font Color on Hover"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:671
+msgid "Item Paddings"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:334
+msgid "Item Title Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:153
+msgid "Items"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:140
+msgid "Items gap"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:257
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:503
+msgid "Justify"
+msgstr ""
+
+#: addons/VinDecoder/classes/Vin_Decoder.php:36
+msgid "Keep empty"
+msgstr ""
+
+#: addons/SavedSearch/filters.php:604
+msgid "Keyword"
+msgstr ""
+
+#: templates/saved-search/saved-searches.php:47
+msgid "Keywords"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:284
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:68
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:63
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:111
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:142
+msgid "Label"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:432
+#: elementor/inc/Widgets/CarListingTabs.php:463
+msgid "Label Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:168
+#: elementor/inc/Widgets/SingleListing/Actions.php:221
+#: elementor/inc/Widgets/SingleListing/Actions.php:275
+msgid "Label color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:291
+msgid "Label Icon"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:990
+#: elementor/inc/Widgets/CarListingTabs.php:1040
+msgid "Label Icon Color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:310
+msgid "Label Icon Right"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:976
+#: elementor/inc/Widgets/CarListingTabs.php:1026
+msgid "Label Icon Size"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:303
+msgid "Label Right"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:236
+msgid "Label Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:228
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:140
+msgid "Label typography"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:79
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:64
+msgid "Labels"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:268
+msgid "Labels color"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:280
+msgid "Labels meta color"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:59
+msgid "Large"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:67
+msgid "Lattitute"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_general_field.php:18
+msgid "Learn more"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:96
+#: elementor/inc/Widgets/ListingsList.php:79
+#: elementor/inc/Widgets/ListingsGrid.php:78
+msgid "Leave empty or input \"-1\" to show infinite number of listings"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:65
+msgid "Leave empty or input \"-1\" to show infinite number of posts"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:97
+msgid "Leave empty to use default pin icon from Google"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:184
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:245
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:491
+#: elementor/inc/Widgets/ListingsCarousel.php:505
+#: elementor/inc/Widgets/HeroSlider.php:108
+#: elementor/inc/Widgets/HeroBanner.php:97
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:322
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:27
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:73
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:119
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:165
+msgid "Left"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:969
+msgid "Left Part"
+msgstr ""
+
+#: elementor/inc/Widgets/ImageCarousel.php:107
+msgid "Lightbox"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:136
+#: elementor/inc/Widgets/ListingsGrid.php:92
+msgid "Link Icon"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:278
+#: elementor/inc/Widgets/ListingsGrid.php:159
+msgid "Link Icon Size"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:147
+#: elementor/inc/Widgets/ListingsGrid.php:102
+msgid "Link label"
+msgstr ""
+
+#: elementor/inc/Widgets/PlayVideo.php:50
+msgid "Link to Video"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:157
+#: elementor/inc/Widgets/ListingsGrid.php:112
+msgid "Link URL"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:68
+msgid "Links with delimiters"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:343
+#: elementor/inc/Widgets/CarListingTabs.php:478
+msgid "Listing Card"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:85
+msgid "Listing Categories Masonry"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:295
+msgid "Listing Category Icons Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:306
+msgid "Listing Category Name Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:215
+msgid "Listing Image Height"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:51
+msgid "Listing Map"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:225
+msgid "Listing Meta Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:235
+msgid "Listing Meta Line Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:255
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:180
+msgid "Listing Normal Price Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:245
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:159
+msgid "Listing Price Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:169
+msgid "Listing Price Label Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:265
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:193
+msgid "Listing Regular Price Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:55
+msgid "Listing Specifications"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:81
+msgid "Listing Tabs"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:275
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:204
+msgid "Listing Title Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:285
+msgid "Listing Title Label Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:82
+#: elementor/inc/Widgets/ListingsList.php:65
+#: elementor/inc/Widgets/ListingsGrid.php:64
+msgid "Listing Types"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:136
+msgid "Listings (default)"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:61
+msgid "Listings Carousel"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:43
+msgid "Listings Grid"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsList.php:52
+msgid "Listings List"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:46
+msgid "Listings Map"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:173
+msgid "Listings Per View"
+msgstr ""
+
+#: elementor/inc/Helpers/RegisterActions.php:402
+#: templates/elementor/widgets/car-listing-tabs.php:196
+msgid "Load more"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:44
+#: elementor/inc/Widgets/LoanCalculator.php:106
+#: elementor/inc/Widgets/SingleListing/Actions.php:98
+#: templates/elementor/widgets/single-listing/actions.php:82
+msgid "Loan Calculator"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:65
+#: templates/elementor/widgets/calculator-inline.php:61
+#: templates/elementor/widgets/calculator-horizontal.php:60
+msgid "Loan Term"
+msgstr ""
+
+#: addons/SavedSearch/filters.php:609
+#: templates/saved-search/saved-searches.php:52
+#: elementor/inc/Helpers/Helper.php:122
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:175
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1445
+msgid "Location"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:118
+msgid "Logo 1"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:142
+msgid "Logo 2"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingData.php:88
+msgid "Logotypes layout"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:75
+msgid "Longitude"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:98
+msgid "Make"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Manage classified listings from the WordPress admin panel, and allow users "
+"to post classified listings directly to your website."
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:87
+msgid "Map"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:90
+msgid "Map Height"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:105
+msgid "Map ScrollWheel"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:97
+msgid "Map Zoom"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:420
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:379
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:661
+msgid "Margin"
+msgstr ""
+
+#: addons/VinDecoder/providers/Market_Check_Decoder.php:75
+msgid "MarketCheck"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:88
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:151
+msgid "Massage to owner"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:343
+msgid "Max"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:67
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:52
+msgid "Media"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:58
+msgid "Medium"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:112
+msgid "Message To Dealer"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:437
+msgid "Meta Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:457
+msgid "Meta Box Padding"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:447
+msgid "Meta Line Color"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:101
+msgid "Mileage"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:91
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:92
+msgid "Minimum width: 1024px."
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:106
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:110
+msgid "Minimum width: 768px."
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:99
+msgid "Model"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:531
+#: elementor/inc/Widgets/HeroSlider.php:992
+#: elementor/inc/Widgets/HeroBanner.php:500
+msgid "Month"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:66
+#: templates/elementor/widgets/calculator-inline.php:62
+#: templates/elementor/widgets/calculator-horizontal.php:61
+msgid "month"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:92
+#: templates/elementor/widgets/calculator-inline.php:92
+#: templates/elementor/widgets/calculator-horizontal.php:84
+msgid "Monthly Payment"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:49
+msgid "Motors VinDecoder Input"
+msgstr ""
+
+#: includes/libraries/compatibility/main.php:22
+msgid "Motors – Car Dealer, Classifieds & Listing from WordPress.org"
+msgstr ""
+
+#. Name of the plugin
+msgid "Motors – Car Dealer, Classifieds & Listing Pro"
+msgstr ""
+
+#: addons/VinDecoder/providers/Nhtsa_Check_Decoder.php:273
+msgid "National Highway Traffic Safety Administration"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:191
+#: elementor/inc/Widgets/ListingsCarousel.php:267
+#: elementor/inc/Widgets/ListingsCarousel.php:547
+#: elementor/inc/Widgets/ImageCarousel.php:185
+#: elementor/inc/Widgets/TestimonialsCarousel.php:208
+msgid "Navigation"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:309
+msgid "Navigation Arrow Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:386
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:246
+msgid "Navigation Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:400
+msgid "Navigation Background Color On Hover"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:552
+#: elementor/inc/Widgets/TestimonialsCarousel.php:742
+msgid "Navigation Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:563
+#: elementor/inc/Widgets/TestimonialsCarousel.php:753
+msgid "Navigation Hover Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:414
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:257
+msgid "Navigation Icon Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:428
+msgid "Navigation Icon Color On Hover"
+msgstr ""
+
+#: templates/saved-search/saved-searches.php:104
+msgid "new listings"
+msgstr ""
+
+#: addons/SavedSearch/filters.php:639
+msgid "New listings found for your saved search!"
+msgstr ""
+
+#: templates/saved-search/saved-search-email.php:13
+msgid "New Listings Notification"
+msgstr ""
+
+#: templates/user/private/password-recovery.php:35
+msgid "New password"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:256
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:403
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:540
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:694
+#: elementor/inc/Widgets/PostsGrid.php:150
+#: elementor/inc/Widgets/CarListingTabs.php:414
+#: elementor/inc/Widgets/CarListingTabs.php:629
+#: elementor/inc/Widgets/CarListingTabs.php:782
+#: elementor/inc/Widgets/ListingsList.php:154
+#: elementor/inc/Widgets/SingleListing/Actions.php:158
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:104
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:89
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:340
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:691
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1042
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1452
+msgid "Normal"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:417
+msgid "Normal Price Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:248
+msgid "Number of Filter Columns"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:90
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:91
+msgid "Number of Items on Desktop"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:105
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:109
+msgid "Number of Items on Tablet"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:61
+msgid "Number of Posts"
+msgstr ""
+
+#: elementor/inc/Widgets/ImageCarousel.php:80
+msgid "Number of Visible Items"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1236
+msgid "Number Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:166
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:63
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:94
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:104
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:135
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:177
+msgid "Off"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:165
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:62
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:93
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:103
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:134
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:176
+msgid "On"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:71
+msgid "One Column"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingData.php:91
+msgid "One column"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:103
+#: elementor/inc/Widgets/ListingsList.php:86
+#: elementor/inc/Widgets/ListingsGrid.php:120
+msgid "Only Featured Listings"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:310
+msgid "Only for User Role Dealer"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:261
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:273
+msgid "Only for User Role Subscriber"
+msgstr ""
+
+#: addons/SocialLogin/shortcode.php:10
+msgid "or sign in with socials"
+msgstr ""
+
+#: addons/SocialLogin/shortcode.php:10
+msgid "or sign up with socials"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:92
+#: elementor/inc/Widgets/ListingsList.php:75
+#: elementor/inc/Widgets/ListingsGrid.php:74
+msgid "Overall Number of Listings"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:408
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:359
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:641
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:355
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:270
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:610
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:961
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1371
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1720
+msgid "Padding"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:260
+#: elementor/inc/Widgets/ListingsList.php:141
+#: elementor/inc/Widgets/ImageCarousel.php:178
+#: elementor/inc/Widgets/TestimonialsCarousel.php:231
+msgid "Pagination"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:777
+msgid "Pagination Active Border Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:584
+msgid "Pagination Active Bullet Color"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:764
+msgid "Pagination Active Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:574
+msgid "Pagination Bullets Color"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:790
+msgid "Pagination Color"
+msgstr ""
+
+#: addons/VinDecoder/providers/Vin_Audit_History_Decoder.php:105
+msgid "Password"
+msgstr ""
+
+#: templates/user/private/password-recovery.php:22
+msgid "Password changed"
+msgstr ""
+
+#: templates/user/private/password-recovery.php:30
+msgid "Password Recovery"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:242
+#: elementor/inc/Widgets/ListingsCarousel.php:242
+#: elementor/inc/Widgets/ImageCarousel.php:160
+#: elementor/inc/Widgets/HeroSlider.php:273
+#: elementor/inc/Widgets/TestimonialsCarousel.php:190
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:120
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:154
+msgid "Pause on Mouseover"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:209
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:121
+msgid "PDF"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:135
+msgid "PDF Brochure"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:85
+#: templates/elementor/widgets/single-listing/actions.php:164
+msgid "PDF brochure"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:605
+#: elementor/inc/Widgets/HeroSlider.php:1066
+#: elementor/inc/Widgets/HeroBanner.php:594
+msgid "Per Month Color"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:144
+#: elementor/inc/Widgets/HeroBanner.php:130
+msgid "Per Month Title"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:76
+msgid "Percent"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:162
+#: elementor/inc/Widgets/HeroSlider.php:568
+#: elementor/inc/Widgets/HeroSlider.php:1029
+#: elementor/inc/Widgets/HeroBanner.php:147
+#: elementor/inc/Widgets/HeroBanner.php:547
+msgid "Period"
+msgstr ""
+
+#: templates/user/listing-list-user-info.php:59
+msgid "Personal Seller"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:97
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:132
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:61
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1035
+msgid "Phone"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1073
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1165
+msgid "Phone Color"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:103
+msgid "Photo"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:113
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:95
+msgid "Pin Image"
+msgstr ""
+
+#: templates/inventory-search-results-carousel-loop.php:106
+#: templates/car-filter-loop.php:29
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:126
+#: templates/elementor/widgets/listings-grid.php:132
+#: templates/elementor/widgets/listings-carousel.php:138
+msgid "Placeholder"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:293
+msgid "Placeholder Color"
+msgstr ""
+
+#: elementor/inc/Widgets/PlayVideo.php:32
+msgid "Play Video"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:168
+#: templates/elementor/widgets/calculator-inline.php:181
+#: templates/elementor/widgets/calculator-horizontal.php:173
+msgid "Please fill Down Payment field"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:158
+#: templates/elementor/widgets/calculator-inline.php:171
+#: templates/elementor/widgets/calculator-horizontal.php:163
+msgid "Please fill Interest Rate field"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:163
+#: templates/elementor/widgets/calculator-inline.php:176
+#: templates/elementor/widgets/calculator-horizontal.php:168
+msgid "Please fill Period field"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:153
+#: templates/elementor/widgets/calculator-inline.php:166
+#: templates/elementor/widgets/calculator-horizontal.php:158
+msgid "Please fill Vehicle Price field"
+msgstr ""
+
+#: includes/libraries/compatibility/main.php:21
+msgid "Please install Motors WordPress Plugin!"
+msgstr ""
+
+#: templates/saved-search/saved-search-button.php:25
+msgid "Please select search parameters!"
+msgstr ""
+
+#: includes/libraries/compatibility/main.php:38
+#, php-format
+msgid ""
+"Please update the Motors - Car Dealer, Classifieds & Listing plugin to "
+"version %s"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:43
+msgid "Posts Grid"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:224
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:79
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:105
+msgid "Previous/Next Buttons"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:126
+#: elementor/inc/Widgets/HeroSlider.php:434
+#: elementor/inc/Widgets/HeroSlider.php:895
+#: elementor/inc/Widgets/HeroBanner.php:113
+#: elementor/inc/Widgets/HeroBanner.php:363
+#: elementor/inc/Widgets/SingleListing/Price.php:36
+msgid "Price"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:390
+msgid "Price Background Color"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:379
+#: elementor/inc/Widgets/HeroSlider.php:840
+#: elementor/inc/Widgets/HeroBanner.php:260
+msgid "Price Block Margin"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:400
+msgid "Price Box Padding"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:472
+#: elementor/inc/Widgets/HeroSlider.php:933
+#: elementor/inc/Widgets/HeroBanner.php:411
+msgid "Price Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:169
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:81
+msgid "Print"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:84
+msgid "Print Button"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/actions.php:207
+msgid "Print page"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/classified/user-data-advanced.php:145
+msgid "Private Seller"
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_admin_page.php:17
+msgid "Provider API Settings"
+msgstr ""
+
+#: addons/VinDecoder/VinDecoderMain.php:128
+msgid "Providers"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:77
+msgid "Published Date"
+msgstr ""
+
+#: addons/VinDecoder/functions.php:57
+msgid "Recheck"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:85
+#: elementor/inc/Widgets/HeroSlider.php:1259
+#: elementor/inc/Widgets/HeroBanner.php:86
+msgid "Rectangle content"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:333
+#: elementor/inc/Widgets/ListingsGrid.php:214
+msgid "Redirect Link Icon Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:323
+#: elementor/inc/Widgets/ListingsGrid.php:204
+msgid "Redirect Link Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:129
+#: elementor/inc/Widgets/ListingsGrid.php:85
+msgid "Redirect Link to Search Results"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:427
+#: elementor/inc/Widgets/SingleListing/Price.php:66
+#: elementor/inc/Widgets/SingleListing/Price.php:76
+msgid "Regular Price Text Color"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:60
+#: templates/elementor/widgets/single-listing/actions.php:139
+msgid "Remove from list"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:815
+#: elementor/inc/Widgets/CarListingTabs.php:886
+msgid "Reset Button Background"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:833
+#: elementor/inc/Widgets/CarListingTabs.php:904
+msgid "Reset Button Border"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:825
+#: elementor/inc/Widgets/CarListingTabs.php:896
+msgid "Reset Button Box Shadow"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:771
+msgid "Reset Button Color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:799
+msgid "Reset Button Padding"
+msgstr ""
+
+#: templates/elementor/widgets/car-listing-tabs.php:343
+msgid "Reset search fields"
+msgstr ""
+
+#: addons/VinDecoder/providers/Israel_Vin_Decoder.php:374
+msgid "Resource API for other fields"
+msgstr ""
+
+#: addons/VinDecoder/providers/Israel_Vin_Decoder.php:371
+msgid "Resource API Key for list items"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:254
+#: elementor/inc/Widgets/ListingsCarousel.php:251
+#: elementor/inc/Widgets/ImageCarousel.php:169
+#: elementor/inc/Widgets/TestimonialsCarousel.php:199
+msgid "Reverse Direction"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:309
+msgid "Review Amount Color"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/classified/user-data-advanced.php:72
+msgid "Reviews"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:188
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:253
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:499
+#: elementor/inc/Widgets/ListingsCarousel.php:506
+#: elementor/inc/Widgets/HeroSlider.php:110
+#: elementor/inc/Widgets/HeroBanner.php:98
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:323
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:35
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:81
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:127
+#: elementor/inc/Widgets/Controls/StyleControls/AlignControl.php:173
+msgid "Right"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:1019
+msgid "Right Part"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:84
+#: elementor/inc/Widgets/HeroSlider.php:776
+#: elementor/inc/Widgets/HeroBanner.php:85
+msgid "Rounded content"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:179
+msgid "Sales Hours Content"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:156
+msgid "Sales Hours Icon"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:169
+msgid "Sales Hours Title"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:139
+msgid "Sales Phone Content"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:116
+msgid "Sales Phone Icon"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:129
+msgid "Sales Phone Title"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:16
+msgid "Save Search"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:42
+msgid "Save search"
+msgstr ""
+
+#: templates/saved-search/saved-search-button.php:10
+msgid "Saved"
+msgstr ""
+
+#: templates/saved-search/saved-searches.php:86
+#: templates/saved-search/saved-search-user-navigation.php:6
+#: templates/saved-search/saved-search-popup-link.php:8
+msgid "Saved Searches"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/actions.php:117
+msgid "Schedule Test Drive"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:220
+#: elementor/inc/Widgets/CarListingTabs.php:229
+#: templates/elementor/widgets/car-listing-tabs.php:339
+msgid "Search"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:697
+#: elementor/inc/Widgets/CarListingTabs.php:750
+msgid "Search Button Background"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:647
+#: elementor/inc/Widgets/CarListingTabs.php:735
+msgid "Search Button Border"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:662
+#: elementor/inc/Widgets/CarListingTabs.php:848
+msgid "Search Button Border Radius"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:707
+#: elementor/inc/Widgets/CarListingTabs.php:760
+msgid "Search Button Box Shadow"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:681
+msgid "Search Button Padding"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:618
+msgid "Search Button Settings"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:636
+#: elementor/inc/Widgets/CarListingTabs.php:724
+msgid "Search Button Text"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:606
+msgid "Search Icon Color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:587
+msgid "Search Icon Margin"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:562
+msgid "Search Icon Size"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:228
+msgid "Search Label"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:551
+msgid "Search Label Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsMap.php:83
+msgid "Search Radius"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/search-results.php:26
+msgid "Search results"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:58
+msgid "Search results carousel"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:156
+#: elementor/inc/Widgets/ListingsGrid.php:111
+msgid "Search Results Link"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:146
+#: elementor/inc/Widgets/ListingsGrid.php:101
+msgid "Search Results Link Label"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:215
+#: elementor/inc/Widgets/CarListingTabs.php:546
+msgid "Search Tab"
+msgstr ""
+
+#: addons/VinDecoder/providers/Vin_Eu_Decoder.php:293
+#: addons/VinDecoder/providers/Vin_Eu_History_Decoder.php:139
+msgid "Secret Key"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:46
+msgid "Select background color for the button."
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:60
+msgid "Select background color for the input."
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:263
+msgid "Select Filter Options"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:122
+msgid "Select Parameter"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:53
+msgid "Select text color for the button."
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:67
+msgid "Select text color for the input."
+msgstr ""
+
+#: elementor/inc/Widgets/SellYourCar.php:31
+msgid "Sell Your Car"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingSellersNotes.php:32
+msgid "Seller's notes"
+msgstr ""
+
+#: templates/user/private/password-recovery.php:37
+msgid "Set new password"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:188
+#: elementor/inc/Widgets/ImageCarousel.php:100
+#: elementor/inc/Widgets/TestimonialsCarousel.php:143
+msgid "Set numbers of slides to define and enable group sliding"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_providers_title.php:56
+msgid "Set this method as the default choice for seamless integration."
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_general_field.php:43
+msgid "Settings"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:185
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:97
+msgid "Share"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:96
+#: templates/elementor/widgets/single-listing/actions.php:183
+#: templates/elementor/widgets/single-listing/actions.php:186
+msgid "Share this"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:128
+msgid "Sharing"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:106
+msgid "Show"
+msgstr ""
+
+#: elementor/inc/Helpers/RegisterActions.php:413
+#: templates/elementor/widgets/car-listing-tabs.php:211
+msgid "Show all"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:148
+msgid "Show Found Cars block"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:84
+msgid "Show Number"
+msgstr ""
+
+#: templates/user/listing-list-user-info.php:70
+msgid "Show number"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1085
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1177
+msgid "Show Number Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:83
+msgid "Show Number Label"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1273
+msgid "Show Number Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:84
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:69
+msgid "Show Sold label"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingData.php:52
+msgid "Show Table"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:106
+msgid "Show VIN"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:104
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:24
+msgid "Show “Try a sample VIN”"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:227
+#: elementor/inc/Widgets/ListingsCarousel.php:230
+#: elementor/inc/Widgets/ImageCarousel.php:148
+#: elementor/inc/Widgets/HeroSlider.php:259
+#: elementor/inc/Widgets/TestimonialsCarousel.php:178
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:106
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:140
+msgid "Slide Duration"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:79
+msgid "Slide Style"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:91
+msgid "Slider"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:288
+#: elementor/inc/Widgets/HeroBanner.php:819
+msgid "Slider Height"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:214
+msgid "Slides"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:68
+msgid "Slides Count per view"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:184
+#: elementor/inc/Widgets/ImageCarousel.php:96
+#: elementor/inc/Widgets/TestimonialsCarousel.php:139
+msgid "Slides Per Transition"
+msgstr ""
+
+#: templates/listing-cars/listing-directory-badges.php:33
+#: templates/elementor/widgets/single-listing/gallery-carousel.php:195
+#: templates/elementor/widgets/single-listing/gallery-mosaic.php:89
+msgid "Sold"
+msgstr ""
+
+#: elementor/inc/Widgets/InventorySortBy.php:37
+msgid "Sort By"
+msgstr ""
+
+#: templates/listing-cars/listing-directory-badges.php:20
+msgid "Special"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:216
+#: elementor/inc/Widgets/ImageCarousel.php:141
+#: elementor/inc/Widgets/HeroSlider.php:244
+#: elementor/inc/Widgets/TestimonialsCarousel.php:171
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:91
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:125
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:84
+msgid "Speed of slide animation in milliseconds"
+msgstr ""
+
+#: templates/elementor/widgets/posts-grid/posts-grid-loop.php:63
+msgid "Sticky"
+msgstr ""
+
+#: templates/elementor/widgets/posts-grid/posts-grid-loop.php:19
+#: templates/elementor/widgets/posts-grid/posts-grid-loop.php:56
+msgid "Sticky Post"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:84
+msgid "Sticky posts"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:91
+msgid "Stock"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:33
+#: templates/elementor/widgets/single-listing/actions.php:63
+msgid "stock"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:96
+msgid "Stretch Carousel"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:108
+#: elementor/inc/Widgets/PostsGrid.php:72
+#: elementor/inc/Widgets/SellYourCar.php:39
+#: elementor/inc/Widgets/ArrowBanner.php:125
+#: elementor/inc/Widgets/LoanCalculator.php:173
+#: elementor/inc/Widgets/HeroBanner.php:196
+#: elementor/inc/Widgets/SingleListing/CarMPG.php:58
+#: elementor/inc/Widgets/SingleListing/Actions.php:64
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:216
+#: elementor/inc/Widgets/SingleListing/Price.php:51
+#: elementor/inc/Widgets/SingleListing/ListingData.php:83
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:128
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:97
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:82
+msgid "Style"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:120
+#: elementor/inc/Widgets/ListingsGrid.php:137
+msgid "Style 1"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:121
+#: elementor/inc/Widgets/ListingsGrid.php:138
+msgid "Style 2"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsGrid.php:139
+msgid "Style 3"
+msgstr ""
+
+#. Author of the plugin
+msgid "StylemixThemes"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:264
+#: elementor/inc/Widgets/ListingsList.php:114
+#: elementor/inc/Widgets/ImageCarousel.php:191
+#: elementor/inc/Widgets/ListingsGrid.php:154
+#: elementor/inc/Widgets/TestimonialsCarousel.php:568
+msgid "Styles"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:110
+msgid "Subtitle"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:224
+msgid "Subtitle Typography"
+msgstr ""
+
+#: templates/elementor/widgets/listings-grid.php:66
+#: templates/elementor/widgets/listings-carousel.php:69
+#: templates/elementor/widgets/testimonials-carousel.php:81
+#: templates/elementor/widgets/testimonials-carousel.php:122
+#: templates/elementor/widgets/testimonials-carousel.php:159
+#: templates/elementor/widgets/single-listing/contact-info.php:17
+msgid "SVG icon"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:411
+msgid "Tab Heading Text Style"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:112
+msgid "Tab Prefix"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:120
+msgid "Tab Suffix"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:59
+msgid "Tab Title"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:404
+msgid "Tabs"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:298
+msgid "Tabs Background Color"
+msgstr ""
+
+#: templates/listing-cars/listing-directive-list-loop-actions.php:42
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:201
+#: elementor/inc/Widgets/SingleListing/GalleryMosaic.php:113
+msgid "Test Drive"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:114
+msgid "Test Drive Schedule"
+msgstr ""
+
+#: templates/elementor/widgets/testimonials-carousel.php:60
+#: templates/elementor/widgets/testimonials-carousel.php:140
+msgid "Testimonial photo"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:320
+#: elementor/inc/Widgets/TestimonialsCarousel.php:430
+#: elementor/inc/Widgets/TestimonialsCarousel.php:521
+msgid "Testimonials"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:63
+msgid "Testimonials Carousel"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:40
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:146
+#: elementor/inc/Widgets/CarListingTabs.php:528
+msgid "Text"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:139
+msgid "Text Alignment"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:275
+#: addons/SavedSearch/includes/SavedSearchWidget.php:354
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:281
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:547
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:578
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:134
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:210
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:129
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:117
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:175
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:359
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:440
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:710
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:791
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1483
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1563
+msgid "Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:182
+#: elementor/inc/Widgets/SingleListing/Actions.php:235
+#: elementor/inc/Widgets/SingleListing/Actions.php:290
+msgid "Text color"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:528
+msgid "Text Shadow"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingMap.php:160
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:1622
+msgid "Text Typography"
+msgstr ""
+
+#: includes/libraries/compatibility/main.php:39
+msgid ""
+"The current version of Motors Pro is incompatible with older Motors plugin "
+"versions, which may cause some functionalities to work incorrectly or stop "
+"working altogether."
+msgstr ""
+
+#: templates/admin/notices/compatibility.php:13
+msgid ""
+"The latest update covers some important changes across the different areas "
+"of the plugin."
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Price.php:45
+msgid ""
+"The listing price value can be edited in<br />the Listing Manager > Prices "
+"section<br />individually for each single listing."
+msgstr ""
+
+#: addons/VinDecoder/providers/Nhtsa_Check_Decoder.php:274
+msgid ""
+"The service is free, and no extra setup needed. <a href=\"https://www.nhtsa."
+"gov/\">NHTSA</a>- National Highway Traffic Safety Administration of US "
+"Department of Transportation provides FREE API Service for Car "
+"Specifications. you can get more information about API <a href=\"https:"
+"//vpic.nhtsa.dot.gov/api/Home\">Here</a>. *NHTSA does not provide VIN "
+"History Data."
+msgstr ""
+
+#. %s: new plugin version
+#: templates/admin/notices/compatibility.php:21
+#, php-format
+msgid ""
+"The version of the free plugin you're using has not been tested with the "
+"latest update of Motors Pro %s."
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_admin_page.php:11
+msgid "The VIN entered is invalid. Please check and try again."
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:36
+msgid "Theme Default"
+msgstr ""
+
+#: elementor/inc/Widgets/InventorySortBy.php:57
+msgid "Themes Options Link"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:121
+msgid "This will appear after category name"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:199
+msgid "This will appear after found cars count"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:113
+msgid "This will appear before category name"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:189
+msgid "This will appear before found cars count"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:65 elementor/inc/Widgets/Info.php:101
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:111
+#: elementor/inc/Widgets/ListingsCarousel.php:74
+#: elementor/inc/Widgets/ArrowBanner.php:102
+#: elementor/inc/Widgets/LoanCalculator.php:105
+#: elementor/inc/Widgets/ListingsGrid.php:56
+#: elementor/inc/Widgets/HeroSlider.php:118
+#: elementor/inc/Widgets/HeroSlider.php:320
+#: elementor/inc/Widgets/HeroSlider.php:781
+#: elementor/inc/Widgets/HeroSlider.php:1264
+#: elementor/inc/Widgets/HeroBanner.php:106
+#: elementor/inc/Widgets/HeroBanner.php:201
+#: elementor/inc/Widgets/TestimonialsCarousel.php:269
+#: elementor/inc/Widgets/TestimonialsCarousel.php:379
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:69
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:129
+msgid "Title"
+msgstr ""
+
+#: elementor/inc/Widgets/PostsGrid.php:157
+#: elementor/inc/Widgets/PostsGrid.php:187 elementor/inc/Widgets/Info.php:226
+#: elementor/inc/Widgets/ListingsCarousel.php:303
+#: elementor/inc/Widgets/ListingsCarousel.php:348
+#: elementor/inc/Widgets/ContactTabs.php:385
+#: elementor/inc/Widgets/ListingsGrid.php:184
+#: elementor/inc/Widgets/HeroSlider.php:357
+#: elementor/inc/Widgets/HeroSlider.php:818
+#: elementor/inc/Widgets/HeroSlider.php:1301
+#: elementor/inc/Widgets/HeroBanner.php:238
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:211
+msgid "Title Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:377
+msgid "Title color"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:242
+msgid "Title Heading"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:358
+msgid "Title Label Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:313
+#: elementor/inc/Widgets/ListingsGrid.php:194
+msgid "Title Line Color"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:72
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:89
+msgid "Title Tag"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:691
+msgid "Title Text Color"
+msgstr ""
+
+#: elementor/inc/Widgets/ContactTabs.php:419
+#: elementor/inc/Widgets/TestimonialsCarousel.php:807
+msgid "Title Text Style"
+msgstr ""
+
+#: elementor/inc/Widgets/HeroSlider.php:368
+#: elementor/inc/Widgets/HeroSlider.php:829
+#: elementor/inc/Widgets/HeroSlider.php:1312
+#: elementor/inc/Widgets/HeroBanner.php:249
+msgid "Title Two First Words Color"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:133 elementor/inc/Widgets/Info.php:196
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:271
+#: elementor/inc/Widgets/ArrowBanner.php:184
+#: elementor/inc/Widgets/LoanCalculator.php:203
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:108
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:181
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:163
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:342
+msgid "Title Typography"
+msgstr ""
+
+#: templates/admin/notices/compatibility.php:22
+msgid ""
+"To avoid issues, please update the free plugin before updating the Motors "
+"Pro plugin."
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_admin_page.php:14
+msgid "To use this option, you need to configure"
+msgstr ""
+
+#: elementor/inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:32
+#: elementor/inc/Widgets/Controls/StyleControls/VerticalAlignControl.php:72
+msgid "Top"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:597
+msgid "Top border color"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:573
+msgid "Top border size"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/SearchResults.php:139
+msgid "Top Line Color"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:326
+msgid "Top Part Background Color"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:100
+#: templates/elementor/widgets/calculator-inline.php:98
+#: templates/elementor/widgets/calculator-horizontal.php:90
+msgid "Total Amount to Pay"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:96
+#: templates/elementor/widgets/calculator-inline.php:95
+#: templates/elementor/widgets/calculator-horizontal.php:87
+msgid "Total Interest Payment"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:50
+msgid "Trade In Button"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:64
+msgid "Trade In Form"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:218
+msgid "Transition Speed"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:814
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:857
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:120
+msgid "Try a sample VIN"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:75
+msgid "Two Column"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingData.php:95
+msgid "Two Columns"
+msgstr ""
+
+#: elementor/inc/Widgets/CarListingTabs.php:103
+msgid ""
+"Type slug of the category (don't delete anything from autocompleted "
+"suggestions)"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:273
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:519
+#: elementor/inc/Widgets/ContactTabs.php:406
+#: elementor/inc/Widgets/TestimonialsCarousel.php:802
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:265
+#: elementor/inc/Widgets/SingleListing/TradeInButton.php:214
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:512
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:863
+msgid "Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Actions.php:265
+msgid "Unclickable items"
+msgstr ""
+
+#: includes/libraries/compatibility/main.php:40
+msgid "Update"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:538
+msgid "Use Custom Link"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:48
+msgid "User Data Advanced"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:213
+msgid "User Name Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:224
+msgid "User Name Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:260
+msgid "User Role Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:272
+msgid "User Role Typography"
+msgstr ""
+
+#: addons/VinDecoder/providers/Vin_Audit_History_Decoder.php:102
+msgid "Username"
+msgstr ""
+
+#: addons/VinDecoder/providers/Clear_Vin_Decoder.php:123
+#: elementor/inc/Widgets/Info.php:110
+#: elementor/inc/Widgets/SingleListing/ContactInfo.php:139
+msgid "Value"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:267
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:252
+msgid "Value Color"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:258
+msgid "Value color"
+msgstr ""
+
+#: templates/elementor/widgets/listings-search-tabs.php:283
+msgid "Value my Car"
+msgstr ""
+
+#: templates/elementor/widgets/listings-search-tabs.php:111
+msgid "Value my car"
+msgstr ""
+
+#: elementor/inc/Widgets/Info.php:237
+#: elementor/inc/Widgets/SingleListing/ListingSpecifications.php:222
+msgid "Value Typography"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/AttributeBoxes.php:268
+msgid "Value typography"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:111
+msgid "Vehicle Available"
+msgstr ""
+
+#: elementor/inc/Widgets/TestimonialsCarousel.php:307
+#: elementor/inc/Widgets/TestimonialsCarousel.php:417
+#: elementor/inc/Widgets/TestimonialsCarousel.php:508
+msgid "Vehicle Icon"
+msgstr ""
+
+#: templates/elementor/widgets/calculator-vertical.php:46
+#: templates/elementor/widgets/calculator-inline.php:43
+#: templates/elementor/widgets/calculator-horizontal.php:41
+msgid "Vehicle price"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:117
+msgid "Vertical"
+msgstr ""
+
+#: elementor/inc/Widgets/ArrowBanner.php:85
+msgid "Vertical Align"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/gallery-carousel.php:206
+#: templates/elementor/widgets/single-listing/gallery-mosaic.php:100
+#: templates/elementor/widgets/posts-grid/posts-grid-loop.php:51
+msgid "Video"
+msgstr ""
+
+#: templates/saved-search/saved-searches.php:115
+msgid "View"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:148
+#: elementor/inc/Widgets/ListingsGrid.php:103
+#: templates/elementor/widgets/listings-grid.php:35
+#: templates/elementor/widgets/listings-carousel.php:35
+msgid "View all"
+msgstr ""
+
+#: templates/elementor/widgets/listings-grid.php:113
+#: templates/elementor/widgets/listings-carousel.php:117
+msgid "View full information about"
+msgstr ""
+
+#: templates/listing-cars/listing-list-directory-loop.php:45
+msgid "View more"
+msgstr ""
+
+#: templates/saved-search/saved-search-email.php:22
+msgid "View new listings"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCarousel.php:117
+#: elementor/inc/Widgets/ListingsGrid.php:134
+#: elementor/inc/Widgets/TestimonialsCarousel.php:76
+msgid "View Style"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:114
+msgid "View Type"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:102
+#: templates/elementor/widgets/single-listing/listing-data.php:118
+msgid "VIN"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:18
+msgid "VIN Decoder"
+msgstr ""
+
+#: addons/VinDecoder/nuxy-templates/vin_decoder_general_field.php:17
+msgid "VIN Decoder Providers"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/ListingData.php:60
+msgid "VIN Number"
+msgstr ""
+
+#: templates/elementor/widgets/single-listing/actions.php:102
+msgid "VIN report"
+msgstr ""
+
+#: addons/VinDecoder/providers/Vin_Audit_History_Decoder.php:20
+#: addons/VinDecoder/providers/Vin_Audit_Decoder.php:74
+msgid "VinAudit"
+msgstr ""
+
+#: addons/VinDecoder/providers/Vin_Eu_Decoder.php:72
+#: addons/VinDecoder/providers/Vin_Eu_History_Decoder.php:15
+msgid "Vindecoder.eu"
+msgstr ""
+
+#: templates/saved-search/saved-search-email.php:18
+msgid "We have found new listings for your saved search:"
+msgstr ""
+
+#: templates/admin/notices/compatibility.php:13
+msgid ""
+"We highly recommend you <a href=\"https://docs.stylemixthemes."
+"com/motors/troubleshooting/update-issues\"> back up your site and test the "
+"update on a staging site</a> before any updates."
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/WhatsApp.php:55
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:133
+#: elementor/inc/Widgets/SingleListing/Classified/UserDataAdvanced.php:333
+msgid "WhatsApp"
+msgstr ""
+
+#: elementor/inc/Widgets/ListingsCategoriesMasonry.php:247
+#: elementor/inc/Widgets/ListingsCarousel.php:244
+#: elementor/inc/Widgets/ImageCarousel.php:162
+#: elementor/inc/Widgets/HeroSlider.php:277
+#: elementor/inc/Widgets/TestimonialsCarousel.php:192
+#: elementor/inc/Widgets/SingleListing/GalleryCarouselMini.php:124
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:158
+msgid ""
+"When enabled autoplay will be paused on mouse enter over carousel container"
+msgstr ""
+
+#: addons/VinDecoder/templates/stm_auto_complete_template.php:18
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:821
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:127
+msgid "Whoops, looks like something went wrong. Please try again"
+msgstr ""
+
+#: elementor/inc/Widgets/LoanCalculator.php:164
+msgid "Wide version"
+msgstr ""
+
+#: addons/SavedSearch/includes/SavedSearchWidget.php:162
+#: addons/VinDecoder/widgets/vindecoder-elementor-widget.php:305
+msgid "Width"
+msgstr ""
+
+#: elementor/inc/Widgets/SingleListing/GalleryCarousel.php:97
+msgid "Will take effect when listing has more than 2 medias to display"
+msgstr ""
+
+#: elementor/inc/Helpers/Helper.php:100
+msgid "Year"
+msgstr ""
+
+#: addons/VinDecoder/widgets/vindecoder-vc-widget.php:26
+msgid "Yes"
+msgstr ""
+
+#: templates/saved-search/saved-search-email.php:21
+msgid "You can view them by following this link:"
+msgstr ""
+
+#: templates/saved-search/saved-search-button.php:34
+msgid "You have been reached the limit."
+msgstr ""
+
+#: templates/saved-search/saved-searches.php:87
+msgid "You have not saved searches yet."
+msgstr ""
